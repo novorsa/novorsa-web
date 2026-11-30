@@ -170,7 +170,7 @@ export const en: Dict = {
     ],
     after: [
       "AI continuously finds companies that match your criteria",
-      "It prepares an analysis for each: finances, growth, planned activities",
+      "For each company, AI summarises its finances, recent developments and planned activities",
       "The salesperson approves the lead and gets materials with suggested next steps",
       "Everything is recorded in the CRM with a complete history",
     ],
@@ -274,21 +274,21 @@ export const en: Dict = {
     ],
     points: ["The application is yours", "Connected to the systems you already use", "With AI where it makes sense"],
     cta: "Request a consultation",
-    more: "More about applications",
+    more: "Explore apps",
   },
 
   appsPage: {
     eyebrow: "Custom applications",
     title: "Apps built around your processes",
-    lead: "When off-the-shelf tools aren’t enough, we design and build an application tailored to your process. Connected to the systems you already use, with AI where it makes sense.",
-    ctaTitle: "Let’s go through the application you need.",
+    lead: "When off-the-shelf tools aren’t enough, we design and build an application tailored to your process. We connect it to the systems you already use and add AI where it helps your team.",
+    ctaTitle: "Let’s talk about the app your team needs.",
     areasEyebrow: "Possibilities",
     areasTitle: "What we can create for you",
     areasLead: "Examples of applications that save companies time and simplify everyday work.",
     areas: [
       { title: "Internal tools", text: "For teams that currently work in spreadsheets and emails.", items: ["Team planning and management", "Onboarding of new employees", "Internal portals", "Ticketing systems"] },
       { title: "Client and partner portals", text: "Clients and partners find what they need without calls and emails.", items: ["Ordering systems", "Ticketing systems", "Order status and management", "Partner portals"] },
-      { title: "Approvals, requests and records", text: "Every request follows a clear path and nothing gets lost.", items: ["Orders and expenses", "Employee requests", "Invoice and contract records", "Notification system"] },
+      { title: "Approvals, requests and records", text: "Every request follows a clear path and nothing gets lost.", items: ["Orders and expenses", "Employee requests", "Document and contract records", "Notification system"] },
       { title: "Overviews and reporting", text: "Numbers from different systems in one place.", items: ["Management reporting", "Team dashboards", "Automated reports", "Combined data from CRM and ERP"] },
     ],
     processEyebrow: "Approach",
@@ -307,7 +307,7 @@ export const en: Dict = {
       { q: "How much does a custom application cost?", a: "It depends on the scope. After the analysis and design, you get a fixed price that won’t change without your approval." },
       { q: "How long does development take?", a: "It depends on the scope of the application. You get an exact timeline together with the design, and you see the first working parts during development." },
       { q: "Who owns the finished application?", a: "With custom development, the application is yours. Ownership rights and access to the source code are set out precisely in the contract." },
-      { q: "Can the application connect to our systems?", a: "Yes. We connect applications to Microsoft 365, CRM, ERP, accounting, HR and recruiting systems via APIs. We verify the integration options during the analysis." },
+      { q: "Can the application connect to our systems?", a: "Yes. We connect applications to Microsoft 365, CRM, ERP, accounting, HR and recruitment systems via APIs. We verify the integration options during the analysis." },
       { q: "Who develops the application?", a: "We handle the design and project management; development is delivered with our trusted development partner. You have one partner responsible for the whole result." },
       { q: "What happens after launch?", a: "We support the application, handle user requests and keep developing it as needed." },
     ],
@@ -322,7 +322,7 @@ export const en: Dict = {
       { title: "Initial conversation", text: "In a free 30-minute call, we discuss which tasks take up the most time in your company.", out: "First estimate of potential" },
       { title: "Audit and quantification", text: "We map your processes and quantify the time, cost and effort for each opportunity.", out: "Opportunity map and plan" },
       { title: "Solution design", text: "We design the workflow, the systems and the points where a human decides.", out: "Architecture and budget" },
-      { title: "Pilot", text: "We launch the process with the highest return in live operation.", out: "Measurable result" },
+      { title: "Pilot", text: "We pilot the process with the highest expected return in your day-to-day operations.", out: "Measurable result" },
       { title: "Rollout", text: "We extend the solution, train your people and hand over the documentation.", out: "The solution is yours" },
       { title: "Monitoring and improvement", text: "We monitor operation, handle exceptions and look for further savings.", out: "Regular report" },
     ],
@@ -343,7 +343,7 @@ export const en: Dict = {
 
   roi: {
     eyebrow: "Time savings calculator",
-    title: "How much time does your team spend on manual work?",
+    title: "How much time does manual work take?",
     lead: "Enter one repetitive process and see how much capacity automation could free up.",
     aria: "Calculator",
     formAria: "Calculator inputs",
@@ -371,7 +371,7 @@ export const en: Dict = {
   caseStudies: {
     eyebrow: "Case studies",
     title: "Successful projects",
-    lead: "Selected projects from our practice.",
+    lead: "Examples of projects we’ve delivered for clients.",
     client: "Client",
     result: "Result",
     goal: "Brief",
@@ -424,7 +424,7 @@ export const en: Dict = {
             { strong: "Final output:", text: "structure, content and added value for the client" },
             { strong: "Sales team feedback:", text: "reviewing the outputs and incorporating changes" },
             { strong: "CRM connection:", text: "recording leads with supporting materials, assigning them to salespeople and notifications" },
-            { strong: "Final test and go-live", text: "in live operation" },
+            { strong: "Final testing and launch", text: "" },
           ],
         },
         goal: "Find the top opportunities for one specific service. Not as many leads as possible, but the most promising ones: quality over quantity.",
@@ -437,8 +437,8 @@ export const en: Dict = {
           "Automatic entry of approved leads into the CRM with complete information and materials",
         ],
         result: {
-          headline: "Top vetted leads",
-          text: "The radar regularly identifies and prepares the most promising companies with a score, verified sources and suggested outreach. Salespeople spend their time in meetings, not on research.",
+          headline: "A shortlist of qualified sales leads",
+          text: "The radar identifies promising companies and prepares a brief for each one, with a score, verified sources and a suggested approach. Salespeople spend their time in meetings, not on research.",
         },
         stack: ["Claude", "Microsoft 365", "CRM"],
       },
@@ -539,7 +539,7 @@ export const en: Dict = {
       {
         title: "Your business systems",
         text: "We connect the tools you already use every day.",
-        items: ["Microsoft 365", "Google Workspace", "CRM", "ERP and accounting", "HR systems", "ATS (recruiting systems)"],
+        items: ["Microsoft 365", "Google Workspace", "CRM", "ERP and accounting", "HR systems", "Applicant tracking systems (ATS)"],
       },
       {
         title: "Process automation",
@@ -558,8 +558,8 @@ export const en: Dict = {
     eyebrow: "Next",
     title: "What are you interested in?",
     items: [
-      { to: "process", label: "How we work", title: "From conversation to solution in 6 steps", text: "After the first conversation, we propose the scope of an audit. From it, we choose the first pilot." },
-      { to: "calculator", label: "Calculator", title: "How much time does your team spend on manual work?", text: "Quantify one process in a minute and see how much capacity you could free up." },
+      { to: "process", label: "How we work", title: "From conversation to solution in 6 steps", text: "After our first conversation, we agree the scope of the audit with you. Its findings help us choose which process to pilot first." },
+      { to: "calculator", label: "Calculator", title: "How much time does your team spend on manual work?", text: "Estimate in a minute how much time your team could save on one recurring task." },
       { to: "about", label: "About us", title: "Business first, technology second", text: "Who is behind Novorsa, and when we are not the right fit for you." },
     ],
   },
@@ -589,7 +589,7 @@ export const en: Dict = {
       text: "Jaroslav Pavlisko has 10 years of experience in business and HR consulting, focusing on company management, process optimisation and HR processes. His strong process-oriented and analytical thinking helps him quickly find where a company is losing time and quantify what improving it will bring. He founded Novorsa to help companies use automation and AI where it genuinely saves time, with an emphasis on return on investment and safe deployment.",
       projectsTitle: "His successful implementations",
       projects: [
-        "Migration of a recruiting system (ATS)",
+        "Migration of an applicant tracking system (ATS)",
         "ERP system implementation",
         "Sales process automation",
         "Introduction of financial reporting",
@@ -633,7 +633,7 @@ export const en: Dict = {
       },
       {
         q: "Which systems do you work with?",
-        a: "With common business systems: Microsoft 365, Google Workspace, CRM, ERP, accounting and HR systems, and ATS (recruiting systems). We connect them via APIs, webhooks or platforms such as Power Automate or n8n. We always verify the specific integration options during the audit.",
+        a: "With common business systems: Microsoft 365, Google Workspace, CRM, ERP, accounting and HR systems, and applicant tracking systems (ATS). We connect them via APIs, webhooks or platforms such as Power Automate or n8n. We always verify the specific integration options during the audit.",
       },
       {
         q: "Do you also build custom applications?",
@@ -666,12 +666,12 @@ export const en: Dict = {
     eyebrow: "Free consultation",
     title: "Find out what your company could automate",
     lead: "Tell us what takes up most of your time. We will get back to you within two business days to arrange a free initial consultation.",
-    points: ["30 minutes, online or in person", "No obligation and no sales pressure", "You leave with a first estimate of what is worth automating"],
+    points: ["30 minutes, online or in person", "No obligation and no sales pressure", "You’ll come away with an initial assessment of which tasks are worth automating"],
     directEmail: "Prefer email?",
     phone: "Phone:",
     companyId: "Company ID (IČO)",
     vatId: "VAT ID",
-    areas: ["Sales and CRM", "HR and recruiting", "Finance and administration", "Operations", "Procurement and suppliers", "Management reporting", "Custom application", "Not sure yet"],
+    areas: ["Sales and CRM", "HR and recruitment", "Finance and administration", "Operations", "Procurement and suppliers", "Management reporting", "Custom application", "Not sure yet"],
     areaUnknown: "Not sure yet",
   },
 

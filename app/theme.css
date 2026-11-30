@@ -1645,3 +1645,9 @@ h4 {
 
 /* Úspešné projekty: odskok na konkrétny projekt z úvodnej stránky */
 .case { scroll-margin-top: calc(var(--header-h) + 24px); }
+
+/* Odkaz na Aplikácie: na úzkom displeji sa odkaz zalomí pod text (dlhšie preklady) */
+@media (max-width: 599px) {
+  .apps-link { flex-wrap: wrap; padding: 22px 22px; }
+  .apps-link > span:first-child { min-width: 0; flex: 1 1 100%; }
+}
