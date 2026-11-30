@@ -382,6 +382,17 @@ export const en: Dict = {
         title: "Automated processing of sales leads",
         company: "Services company, 100 employees",
         meta: [{ label: "Implementation", value: "2 days" }],
+        implementation: {
+          title: "How the 2-day implementation went",
+          steps: [
+            { strong: "Preparing the AI agent:", text: "instructions, lead sources, connector setup and the process for gathering information" },
+            { strong: "Lead scoring methodology:", text: "information quality, checks on contacts and financial health, point-based scoring and prioritisation" },
+            { strong: "Processing test:", text: "output document, checking the leads and the accuracy of the methodology and scoring" },
+            { strong: "CRM connection:", text: "checking existing clients and rules for assigning leads to salespeople (regions, service types, current client ownership)" },
+            { strong: "Assignment test and notifications:", text: "email summary of newly added leads" },
+            { strong: "Go-live", text: "with entries written to the CRM" },
+          ],
+        },
         goal: "Automatic processing of new leads and complete records in the CRM, without manual work by salespeople.",
         steps: [
           "Collecting data on potential clients from company sources",

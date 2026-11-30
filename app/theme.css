@@ -1652,3 +1652,12 @@ h4 {
   .flow__desk { display: none; }
   .flow__mob { display: inline; }
 }
+
+/* Úspešné projekty: rozbaľovací priebeh implementácie */
+.case__impl { margin: 4px 0 18px; border: 1px solid var(--line); border-radius: 14px; padding: 0 18px; }
+.case__impl summary { cursor: pointer; padding: 14px 0; font-weight: 500; color: var(--accent); list-style: none; display: flex; justify-content: space-between; gap: 12px; }
+.case__impl summary::-webkit-details-marker { display: none; }
+.case__impl summary::after { content: "+"; font-size: 20px; line-height: 1; }
+.case__impl[open] summary::after { content: "–"; }
+.case__impl ol { margin: 0 0 16px; padding-left: 20px; display: grid; gap: 10px; color: var(--muted); font-size: 15px; }
+.case__impl strong { color: var(--ink); font-weight: 600; }

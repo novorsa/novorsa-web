@@ -382,6 +382,17 @@ export const cz: Dict = {
         title: "Automatizované zpracování obchodních leadů",
         company: "Firma v oblasti služeb, 100 zaměstnanců",
         meta: [{ label: "Implementace", value: "2 dny" }],
+        implementation: {
+          title: "Jak proběhly 2 dny implementace",
+          steps: [
+            { strong: "Příprava AI agenta:", text: "instrukce, zdroje leadů, napojení konektorů a postup při získávání informací" },
+            { strong: "Metodika hodnocení leadů:", text: "kvalita informací, prověření kontaktů a finančního zdraví, bodové hodnocení a určení priority" },
+            { strong: "Test zpracování:", text: "výstupní dokument, ověření leadů, správnosti metodiky a vyhodnocení" },
+            { strong: "Napojení na CRM:", text: "kontrola stávajících klientů a pravidla přiřazování leadů obchodníkům (regiony, typy služeb, aktuální ownership klienta)" },
+            { strong: "Test přiřazování a notifikace:", text: "e-mailový souhrn nahraných leadů" },
+            { strong: "Spuštění do ostrého provozu", text: "se zápisem do CRM" },
+          ],
+        },
         goal: "Automatické zpracování nových leadů a jejich kompletní evidence v CRM, bez ruční práce obchodníků.",
         steps: [
           "Sběr dat o potenciálních klientech z firemních zdrojů",

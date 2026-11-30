@@ -187,6 +187,18 @@ export function Showcases({ lang }: { lang: Lang }) {
                     </li>
                   ))}
                 </ol>
+                {c.implementation && (
+                  <details className="case__impl">
+                    <summary>{c.implementation.title}</summary>
+                    <ol>
+                      {c.implementation.steps.map((st) => (
+                        <li key={st.strong}>
+                          <strong>{st.strong}</strong> {st.text}
+                        </li>
+                      ))}
+                    </ol>
+                  </details>
+                )}
                 {c.detail && (
                   <a className="case__detail" href={path(lang, "caseHr")}>
                     {caseStudies.detailLink} <ArrowRight size={16} />

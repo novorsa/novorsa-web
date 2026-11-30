@@ -386,6 +386,17 @@ export const sk = {
         title: "Automatizované spracovanie obchodných leadov",
         company: "Firma v oblasti služieb, 100 zamestnancov",
         meta: [{ label: "Implementácia", value: "2 dni" }],
+        implementation: {
+          title: "Ako prebehli 2 dni implementácie",
+          steps: [
+            { strong: "Príprava AI agenta:", text: "inštrukcie, zdroje leadov, napojenie konektorov a postup pri získavaní informácií" },
+            { strong: "Metodika hodnotenia leadov:", text: "kvalita informácií, preverenie kontaktov a finančného zdravia, bodové hodnotenie a určenie priority" },
+            { strong: "Test spracovania:", text: "výstupný dokument, overenie leadov, správnosti metodiky a vyhodnotenia" },
+            { strong: "Napojenie na CRM:", text: "kontrola existujúcich klientov a pravidlá priraďovania leadov obchodníkom (regióny, typy služieb, aktuálny ownership klienta)" },
+            { strong: "Test priraďovania a notifikácie:", text: "e-mailový súhrn nahratých leadov" },
+            { strong: "Spustenie do ostrej prevádzky", text: "so zápisom do CRM" },
+          ],
+        },
         goal: "Automatické spracovanie nových leadov a ich kompletná evidencia v CRM, bez ručnej práce obchodníkov.",
         steps: [
           "Zozbieranie dát o potenciálnych klientoch z firemných zdrojov",
