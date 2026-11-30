@@ -125,7 +125,7 @@ export const cz: Dict = {
     eyebrow: "Z praxe",
     title: "Automatizované zpracování obchodních leadů",
     text: "Firma v oblasti služeb se 100 zaměstnanci. Nové leady se samy shromáždí, vyhodnotí, zapíšou do CRM a přidělí obchodníkovi.",
-    link: "Všechny úspěšné projekty",
+    link: "Více o projektu",
     more: {
       title: "Automatické týdenní reporty z náboru",
       text: "Firma v oblasti služeb s 200 zaměstnanci. Přehled o náboru se každý týden sám připraví, uloží na SharePoint a pošle do Microsoft Teams.",

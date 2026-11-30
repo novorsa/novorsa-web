@@ -125,7 +125,7 @@ export const en: Dict = {
     eyebrow: "Case study",
     title: "Automated processing of sales leads",
     text: "A services company with 100 employees. New leads are collected, evaluated, recorded in the CRM and assigned to a salesperson automatically.",
-    link: "All case studies",
+    link: "More about the project",
     more: {
       title: "Automated weekly recruitment reports",
       text: "A services company with 200 employees. Every week, the recruitment overview is prepared automatically, saved to SharePoint and posted to Microsoft Teams.",

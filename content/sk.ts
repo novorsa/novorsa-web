@@ -129,7 +129,7 @@ export const sk = {
     eyebrow: "Z praxe",
     title: "Automatizované spracovanie obchodných leadov",
     text: "Firma v oblasti služieb so 100 zamestnancami. Nové leady sa samé zozbierajú, vyhodnotia, zapíšu do CRM a priradia obchodníkovi.",
-    link: "Všetky úspešné projekty",
+    link: "Viac o projekte",
     more: {
       title: "Automatické týždenné reporty z náboru",
       text: "Firma v oblasti služieb s 200 zamestnancami. Prehľad o nábore sa každý týždeň sám pripraví, uloží na SharePoint a pošle do Microsoft Teams.",
