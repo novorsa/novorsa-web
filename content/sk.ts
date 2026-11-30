@@ -482,6 +482,18 @@ export const sk = {
         title: "Automatické týždenné reporty z náboru",
         company: "Firma v oblasti služieb, 200 zamestnancov",
         meta: [{ label: "Implementácia", value: "1 týždeň" }],
+        implementation: {
+          title: "Ako prebehol 1 týždeň implementácie",
+          steps: [
+            { strong: "Prepojenie s ATS:", text: "napojenie AI cez API podľa dohodnutých oprávnení" },
+            { strong: "Analýza dát:", text: "výber ukazovateľov a informácií pre reporting" },
+            { strong: "Overenie dát:", text: "testovanie a porovnanie s údajmi v ATS, kontrola správnej interpretácie" },
+            { strong: "Formát reportu:", text: "obsah, poradie, dizajn a spôsob zobrazenia ukazovateľov" },
+            { strong: "Odsúhlasenie s klientom:", text: "predstavenie, zapracovanie pripomienok a schválenie finálnej verzie" },
+            { strong: "Ukladanie a záloha:", text: "reporty a spracované dáta na SharePointe" },
+            { strong: "Týždenná rutina:", text: "automatické vytvorenie reportu a príspevku vo vybranom kanáli v MS Teams" },
+          ],
+        },
         goal: "Pravidelný a spoľahlivý prehľad o stave náboru bez ručného skladania reportov z ATS.",
         steps: [
           "Napojenie na ATS cez API",

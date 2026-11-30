@@ -478,6 +478,18 @@ export const cz: Dict = {
         title: "Automatické týdenní reporty z náboru",
         company: "Firma v oblasti služeb, 200 zaměstnanců",
         meta: [{ label: "Implementace", value: "1 týden" }],
+        implementation: {
+          title: "Jak proběhl 1 týden implementace",
+          steps: [
+            { strong: "Propojení s ATS:", text: "napojení AI přes API podle dohodnutých oprávnění" },
+            { strong: "Analýza dat:", text: "výběr ukazatelů a informací pro reporting" },
+            { strong: "Ověření dat:", text: "testování a porovnání s údaji v ATS, kontrola správné interpretace" },
+            { strong: "Formát reportu:", text: "obsah, pořadí, design a způsob zobrazení ukazatelů" },
+            { strong: "Odsouhlasení s klientem:", text: "představení, zapracování připomínek a schválení finální verze" },
+            { strong: "Ukládání a záloha:", text: "reporty a zpracovaná data na SharePointu" },
+            { strong: "Týdenní rutina:", text: "automatické vytvoření reportu a příspěvku ve vybraném kanálu v MS Teams" },
+          ],
+        },
         goal: "Pravidelný a spolehlivý přehled o stavu náboru bez ručního skládání reportů z ATS.",
         steps: [
           "Napojení na ATS přes API",

@@ -478,6 +478,18 @@ export const en: Dict = {
         title: "Automated weekly recruitment reports",
         company: "Services company, 200 employees",
         meta: [{ label: "Implementation", value: "1 week" }],
+        implementation: {
+          title: "How the 1-week implementation went",
+          steps: [
+            { strong: "ATS connection:", text: "connecting AI via API according to the agreed permissions" },
+            { strong: "Data analysis:", text: "selecting indicators and information for reporting" },
+            { strong: "Data verification:", text: "testing and comparing with the data in the ATS, checking correct interpretation" },
+            { strong: "Report format:", text: "content, order, design and how the indicators are displayed" },
+            { strong: "Client sign-off:", text: "presentation, incorporating feedback and approval of the final version" },
+            { strong: "Storage and backup:", text: "reports and processed data in SharePoint" },
+            { strong: "Weekly routine:", text: "automatic creation of the report and a post in the selected MS Teams channel" },
+          ],
+        },
         goal: "A regular, reliable overview of recruitment without manually assembling reports from the ATS.",
         steps: [
           "Connection to the ATS via API",
