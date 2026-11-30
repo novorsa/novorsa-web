@@ -152,8 +152,8 @@ export function Showcases({ lang }: { lang: Lang }) {
       <div className="container">
         <SectionHead eyebrow={caseStudies.eyebrow} title={caseStudies.title} lead={caseStudies.lead} id="cases-title" />
         <ul className="cases">
-          {caseStudies.items.map((c) => (
-            <li key={c.title} className="case">
+          {caseStudies.items.map((c, i) => (
+            <li key={c.title} id={`projekt-${i + 1}`} className="case">
               <div className="case__side">
                 <span className="badge badge--accent">{c.area}</span>
                 <h3>{c.title}</h3>

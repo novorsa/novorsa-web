@@ -6,8 +6,8 @@ import { ArrowRight } from "../ui/Icons";
 export function CaseTeaser({ lang }: { lang: Lang }) {
   const { caseTeaser: c } = getDict(lang);
   const cases = [
-    { id: "teaser-case-title", title: c.title, text: c.text, stats: c.stats },
-    { id: "teaser-case2-title", title: c.more.title, text: c.more.text, stats: c.more.stats },
+    { id: "teaser-case-title", anchor: "projekt-1", title: c.title, text: c.text, stats: c.stats },
+    { id: "teaser-case2-title", anchor: "projekt-4", title: c.more.title, text: c.more.text, stats: c.more.stats },
   ];
   return (
     <section className="section teaser-sec" aria-labelledby="teaser-case-title">
@@ -20,7 +20,7 @@ export function CaseTeaser({ lang }: { lang: Lang }) {
                 {item.title}
               </h2>
               <p>{item.text}</p>
-              <a className="teaser__link" href={path(lang, "solutions", "ukazky")}>
+              <a className="teaser__link" href={path(lang, "solutions", item.anchor)}>
                 {c.link} <ArrowRight size={16} />
               </a>
             </div>
