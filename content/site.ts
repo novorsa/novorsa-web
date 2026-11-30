@@ -9,6 +9,7 @@ export const site = {
   company: {
     name: "JP Business Solutions s. r. o.",
     ico: "55530435",
+    vat: "SK2122025411",
     street: "Kukučínova 4257/4",
     city: "900 25 Chorvátsky Grob",
   },

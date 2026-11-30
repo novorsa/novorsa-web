@@ -1564,9 +1564,6 @@ h4 {
   .teaser-more { grid-template-columns: 180px minmax(0, 1fr) auto; align-items: center; gap: 24px; padding: 24px 48px; }
 }
 
-/* Ako pracujeme: audit hneď pod úvodom, pred krokmi */
-.audit-box { margin: 0 0 48px; }
-
 /* O nás: nadpis princípov za tímom */
 .why__title { margin: 56px 0 20px; }
 
@@ -1644,3 +1641,14 @@ h4 {
 .cs-outputs svg { color: var(--accent); flex: none; }
 .cs-result { display: grid; gap: 14px; justify-items: start; }
 .cs-result .lead { max-width: 760px; }
+
+/* Ukážka procesu: záhlavie a zlúčené kroky na mobile */
+.flow__top { gap: 16px; align-items: flex-start; }
+.flow__live { white-space: nowrap; flex: none; }
+.flow__mob { display: none; }
+@media (max-width: 639px) {
+  .flow__label-sep { display: none; }
+  .flow__label-sub { display: block; }
+  .flow__desk { display: none; }
+  .flow__mob { display: inline; }
+}

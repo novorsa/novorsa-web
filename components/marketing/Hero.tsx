@@ -31,7 +31,14 @@ export function Hero({ lang }: { lang: Lang }) {
 
         <figure className="flow" aria-label={flow.aria}>
           <div className="flow__top">
-            <span>{flow.top}</span>
+            <span className="flow__label">
+              {flow.top.split(" · ").map((part, i) => (
+                <span key={part} className={i ? "flow__label-sub" : undefined}>
+                  {i ? <span className="flow__label-sep"> · </span> : null}
+                  {part}
+                </span>
+              ))}
+            </span>
             <span className="flow__live">{flow.live}</span>
           </div>
           <ol className="flow__steps">
@@ -41,8 +48,26 @@ export function Hero({ lang }: { lang: Lang }) {
                   {s.kind === "done" && <span className="flow__ring" />}
                 </span>
                 <span className="flow__card">
-                  <span className="flow__title">{s.title}</span>
-                  <span className="flow__meta">{s.meta}</span>
+                  <span className="flow__title">
+                    {s.mobileTitle ? (
+                      <>
+                        <span className="flow__desk">{s.title}</span>
+                        <span className="flow__mob">{s.mobileTitle}</span>
+                      </>
+                    ) : (
+                      s.title
+                    )}
+                  </span>
+                  <span className="flow__meta">
+                    {s.mobileMeta ? (
+                      <>
+                        <span className="flow__desk">{s.meta}</span>
+                        <span className="flow__mob">{s.mobileMeta}</span>
+                      </>
+                    ) : (
+                      s.meta
+                    )}
+                  </span>
                 </span>
                 <span className={`flow__tag flow__tag--${s.kind}`}>{s.tag}</span>
               </li>

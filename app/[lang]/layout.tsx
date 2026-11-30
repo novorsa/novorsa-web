@@ -54,6 +54,7 @@ export default async function RootLayout({ children, params }: { children: React
     telephone: site.phone,
     description: t.site.description,
     logo: `${site.url}/icon.svg`,
+    vatID: site.company.vat,
     identifier: { "@type": "PropertyValue", propertyID: "IČO", value: site.company.ico },
     address: {
       "@type": "PostalAddress",

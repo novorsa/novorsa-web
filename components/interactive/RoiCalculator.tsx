@@ -80,9 +80,7 @@ export function RoiCalculator({ t, ctaHref }: { t: Dict["roi"]; ctaHref: string 
         <dl className="roi__rows">
           <div>
             <dt>{t.fte}</dt>
-            <dd>
-              {t.fteApprox} {f.fte(r.fte)} {t.fteUnit}
-            </dd>
+            <dd>{f.fte(r.fte)} FTE</dd>
           </div>
           <div>
             <dt>{t.value}</dt>

@@ -200,6 +200,8 @@ export function ContactSection({ lang }: { lang: Lang }) {
           <br />
           {contact.companyId} {site.company.ico}
           <br />
+          {contact.vatId} {site.company.vat}
+          <br />
           {register.charAt(0).toUpperCase() + register.slice(1)}
         </p>
       </div>
