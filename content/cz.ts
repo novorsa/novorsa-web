@@ -127,11 +127,13 @@ export const cz: Dict = {
     text: "Firma v oblasti služeb se 100 zaměstnanci. Nové leady se samy shromáždí, vyhodnotí, zapíšou do CRM a přidělí obchodníkovi.",
     link: "Všechny úspěšné projekty",
     more: {
-      label: "Další příklad z praxe",
-      area: "HR",
       title: "Automatické týdenní reporty z náboru",
-      text: "Firma s 200 zaměstnanci má každý týden aktuální přehled o náboru v Microsoft Teams, bez ručního skládání reportů.",
-      link: "Celá případová studie",
+      text: "Firma v oblasti služeb s 200 zaměstnanci. Přehled o náboru se každý týden sám připraví, uloží na SharePoint a pošle do Microsoft Teams.",
+      stats: [
+        { dt: "aktuální přehled náboru v Microsoft Teams", dd: "Každý týden" },
+        { dt: "implementace", dd: "1 týden" },
+        { dt: "zaměstnanců", dd: "200" },
+      ],
     },
     stats: [
       { dt: "ušetří každý obchodník (odhad klienta)", dd: "5 hodin týdně" },

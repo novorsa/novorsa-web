@@ -1,6 +1,6 @@
 import { getDict } from "@/content";
-import { path, type Lang } from "@/lib/i18n";
-import { ArrowRight, Check, Globe, Key, Plus, Shield, User, outcomeIcons } from "../ui/Icons";
+import type { Lang } from "@/lib/i18n";
+import { Check, Globe, Key, Plus, Shield, User, outcomeIcons } from "../ui/Icons";
 
 export function SectionHead({ eyebrow, title, lead, id }: { eyebrow: string; title: string; lead?: string; id: string }) {
   return (
@@ -198,11 +198,6 @@ export function Showcases({ lang }: { lang: Lang }) {
                       ))}
                     </ol>
                   </details>
-                )}
-                {c.detail && (
-                  <a className="case__detail" href={path(lang, "caseHr")}>
-                    {caseStudies.detailLink} <ArrowRight size={16} />
-                  </a>
                 )}
                 <ul className="stack" aria-label={caseStudies.stackAria}>
                   {c.stack.map((s) => (

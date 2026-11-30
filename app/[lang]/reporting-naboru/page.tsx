@@ -1,11 +1,7 @@
-import type { Metadata } from "next";
-import { CaseHr } from "@/components/marketing/CaseHr";
-import { langFrom, pageMetadata, type LangParams } from "@/lib/seo";
+import { notFound } from "next/navigation";
 
-export async function generateMetadata(props: LangParams): Promise<Metadata> {
-  return pageMetadata(await langFrom(props), "caseHr");
-}
-
-export default async function CaseHrPage(props: LangParams) {
-  return <CaseHr lang={await langFrom(props)} />;
+// Stránka prípadovej štúdie je dočasne vypnutá. Prípadové štúdie pre všetky 4 projekty
+// pripravíme a zverejníme naraz; obsah zostáva v components/marketing/CaseHr.tsx.
+export default function CaseHrPage() {
+  notFound();
 }

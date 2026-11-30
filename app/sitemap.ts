@@ -10,7 +10,6 @@ const pages: { key: RouteKey; priority: number; changeFrequency: "monthly" | "ye
   { key: "process", priority: 0.8, changeFrequency: "monthly" },
   { key: "calculator", priority: 0.7, changeFrequency: "monthly" },
   { key: "about", priority: 0.7, changeFrequency: "monthly" },
-  { key: "caseHr", priority: 0.7, changeFrequency: "monthly" },
   { key: "contact", priority: 0.8, changeFrequency: "yearly" },
   { key: "privacy", priority: 0.2, changeFrequency: "yearly" },
   { key: "cookies", priority: 0.2, changeFrequency: "yearly" },

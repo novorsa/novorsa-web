@@ -127,11 +127,13 @@ export const en: Dict = {
     text: "A services company with 100 employees. New leads are collected, evaluated, recorded in the CRM and assigned to a salesperson automatically.",
     link: "All case studies",
     more: {
-      label: "Another example from practice",
-      area: "HR",
       title: "Automated weekly recruitment reports",
-      text: "A company with 200 employees gets an up-to-date recruitment overview in Microsoft Teams every week, without assembling reports by hand.",
-      link: "Full case study",
+      text: "A services company with 200 employees. Every week, the recruitment overview is prepared automatically, saved to SharePoint and posted to Microsoft Teams.",
+      stats: [
+        { dt: "up-to-date recruitment overview in Microsoft Teams", dd: "Every week" },
+        { dt: "implementation", dd: "1 week" },
+        { dt: "employees", dd: "200" },
+      ],
     },
     stats: [
       { dt: "saved by each salesperson (client estimate)", dd: "5 hours a week" },

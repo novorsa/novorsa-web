@@ -131,11 +131,13 @@ export const sk = {
     text: "Firma v oblasti služieb so 100 zamestnancami. Nové leady sa samé zozbierajú, vyhodnotia, zapíšu do CRM a priradia obchodníkovi.",
     link: "Všetky úspešné projekty",
     more: {
-      label: "Ďalší príklad z praxe",
-      area: "HR",
       title: "Automatické týždenné reporty z náboru",
-      text: "Firma s 200 zamestnancami má každý týždeň aktuálny prehľad o nábore v Microsoft Teams, bez ručného skladania reportov.",
-      link: "Celá prípadová štúdia",
+      text: "Firma v oblasti služieb s 200 zamestnancami. Prehľad o nábore sa každý týždeň sám pripraví, uloží na SharePoint a pošle do Microsoft Teams.",
+      stats: [
+        { dt: "aktuálny prehľad náboru v Microsoft Teams", dd: "Každý týždeň" },
+        { dt: "implementácia", dd: "1 týždeň" },
+        { dt: "zamestnancov", dd: "200" },
+      ],
     },
     stats: [
       { dt: "ušetrí každý obchodník (odhad klienta)", dd: "5 hodín týždenne" },
