@@ -449,6 +449,19 @@ export const sk = {
         title: "AI asistent pre tím konzultantov",
         company: "Personálna agentúra, 60 zamestnancov",
         meta: [{ label: "Implementácia", value: "1 týždeň" }],
+        implementation: {
+          title: "Ako prebehol 1 týždeň implementácie",
+          steps: [
+            { strong: "Centrálna evidencia v cloude:", text: "jeden zdroj údajov a nastavený proces jej aktualizácie" },
+            { strong: "Mapovanie údajov:", text: "prepojenia, pravidlá a postupy zapracované do inštrukcií modelu" },
+            { strong: "Test a validácia:", text: "vzorové zadania a kontrola výstupov" },
+            { strong: "Projekt v ChatGPT:", text: "určenie členov tímu a zmapovanie ich procesov" },
+            { strong: "Procesy a rutiny:", text: "nastavenie procesov, pravidelných rutín a notifikácií" },
+            { strong: "Napojenie na dokumentáciu:", text: "prepojenie s vybranou dokumentáciou a proces schvaľovania finálnych dokumentov" },
+            { strong: "Pilot s tímom:", text: "test procesov a dokumentov s vybranými členmi tímu" },
+            { strong: "Spustenie ostrej prevádzky", text: "" },
+          ],
+        },
         goal: "Vytvorenie spoľahlivého asistenta pre celý tím na prácu s evidenciou zamestnancov, prípravu reportov a dokumentov. Každý konzultant pracuje so svojimi projektmi a len s nevyhnutnými osobnými údajmi.",
         steps: [
           "Napojenie na centrálnu evidenciu zamestnancov v cloude",

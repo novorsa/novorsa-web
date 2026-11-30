@@ -445,6 +445,19 @@ export const cz: Dict = {
         title: "AI asistent pro tým konzultantů",
         company: "Personální agentura, 60 zaměstnanců",
         meta: [{ label: "Implementace", value: "1 týden" }],
+        implementation: {
+          title: "Jak proběhl 1 týden implementace",
+          steps: [
+            { strong: "Centrální evidence v cloudu:", text: "jeden zdroj údajů a nastavený proces její aktualizace" },
+            { strong: "Mapování údajů:", text: "propojení, pravidla a postupy zapracované do instrukcí modelu" },
+            { strong: "Test a validace:", text: "vzorová zadání a kontrola výstupů" },
+            { strong: "Projekt v ChatGPT:", text: "určení členů týmu a zmapování jejich procesů" },
+            { strong: "Procesy a rutiny:", text: "nastavení procesů, pravidelných rutin a notifikací" },
+            { strong: "Napojení na dokumentaci:", text: "propojení s vybranou dokumentací a proces schvalování finálních dokumentů" },
+            { strong: "Pilot s týmem:", text: "test procesů a dokumentů s vybranými členy týmu" },
+            { strong: "Spuštění ostrého provozu", text: "" },
+          ],
+        },
         goal: "Vytvoření spolehlivého asistenta pro celý tým na práci s evidencí zaměstnanců, přípravu reportů a dokumentů. Každý konzultant pracuje se svými projekty a jen s nezbytnými osobními údaji.",
         steps: [
           "Napojení na centrální evidenci zaměstnanců v cloudu",

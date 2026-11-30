@@ -445,6 +445,19 @@ export const en: Dict = {
         title: "AI assistant for a team of consultants",
         company: "Staffing agency, 60 employees",
         meta: [{ label: "Implementation", value: "1 week" }],
+        implementation: {
+          title: "How the 1-week implementation went",
+          steps: [
+            { strong: "Central records in the cloud:", text: "a single source of data and a process for keeping it up to date" },
+            { strong: "Data mapping:", text: "links, rules and procedures built into the model’s instructions" },
+            { strong: "Testing and validation:", text: "sample tasks and output checks" },
+            { strong: "Project in ChatGPT:", text: "defining team members and mapping their processes" },
+            { strong: "Processes and routines:", text: "setting up processes, regular routines and notifications" },
+            { strong: "Documentation link:", text: "connection to the selected documentation and an approval process for final documents" },
+            { strong: "Pilot with the team:", text: "testing processes and documents with selected team members" },
+            { strong: "Go-live", text: "" },
+          ],
+        },
         goal: "A reliable assistant for the whole team to work with employee records and prepare reports and documents. Each consultant works with their own projects and only with the personal data they need.",
         steps: [
           "Connection to the central employee records in the cloud",
