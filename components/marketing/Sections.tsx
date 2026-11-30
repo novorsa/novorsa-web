@@ -1,6 +1,6 @@
 import { getDict } from "@/content";
-import type { Lang } from "@/lib/i18n";
-import { Check, Globe, Key, Plus, Shield, User, outcomeIcons } from "../ui/Icons";
+import { path, type Lang } from "@/lib/i18n";
+import { ArrowRight, Check, Globe, Key, Plus, Shield, User, outcomeIcons } from "../ui/Icons";
 
 export function SectionHead({ eyebrow, title, lead, id }: { eyebrow: string; title: string; lead?: string; id: string }) {
   return (
@@ -102,20 +102,6 @@ export function Process({ lang, head = true }: { lang: Lang; head?: boolean }) {
             {workProcess.srTitle}
           </h2>
         )}
-        <ol className="steps">
-          {workProcess.steps.map((s, i) => (
-            <li key={s.title} className="step">
-              <span className="step__dot" aria-hidden="true">
-                {i + 1}
-              </span>
-              <div>
-                <h3>{s.title}</h3>
-                <p>{s.text}</p>
-                <span className="step__out">→ {s.out}</span>
-              </div>
-            </li>
-          ))}
-        </ol>
         {!head && (
           <div className="audit-box">
             <div className="audit-box__head">
@@ -133,6 +119,20 @@ export function Process({ lang, head = true }: { lang: Lang; head?: boolean }) {
             </ul>
           </div>
         )}
+        <ol className="steps">
+          {workProcess.steps.map((s, i) => (
+            <li key={s.title} className="step">
+              <span className="step__dot" aria-hidden="true">
+                {i + 1}
+              </span>
+              <div>
+                <h3>{s.title}</h3>
+                <p>{s.text}</p>
+                <span className="step__out">→ {s.out}</span>
+              </div>
+            </li>
+          ))}
+        </ol>
         <div className="human-note">
           <User />
           <p>
@@ -187,6 +187,11 @@ export function Showcases({ lang }: { lang: Lang }) {
                     </li>
                   ))}
                 </ol>
+                {c.detail && (
+                  <a className="case__detail" href={path(lang, "caseHr")}>
+                    {caseStudies.detailLink} <ArrowRight size={16} />
+                  </a>
+                )}
                 <ul className="stack" aria-label={caseStudies.stackAria}>
                   {c.stack.map((s) => (
                     <li key={s} className="badge">
@@ -234,26 +239,7 @@ export function Why({ lang, head = true }: { lang: Lang; head?: boolean }) {
   return (
     <section className="section section--surface" aria-labelledby="why-title">
       <div className="container">
-        {head ? (
-          <SectionHead eyebrow={why.title} title={why.title} lead={why.lead} id="why-title" />
-        ) : (
-          <h2 id="why-title" className="sr-only">
-            {why.srTitle}
-          </h2>
-        )}
-        <ul className="grid grid--3" style={{ listStyle: "none", marginBottom: 20 }}>
-          {why.items.map((w) => (
-            <li key={w.title} className="card" style={{ background: "var(--bg)" }}>
-              <h3 style={{ display: "flex", gap: 10, alignItems: "center" }}>
-                <span style={{ color: "var(--accent)" }}>
-                  <Check />
-                </span>
-                {w.title}
-              </h3>
-              <p>{w.text}</p>
-            </li>
-          ))}
-        </ul>
+        {head && <SectionHead eyebrow={why.title} title={why.title} lead={why.lead} id="why-title" />}
         <div className="team">
           <h2 className="team__title">{why.team.title}</h2>
           <p className="team__lead">{why.team.lead}</p>
@@ -312,6 +298,24 @@ export function Why({ lang, head = true }: { lang: Lang; head?: boolean }) {
             <p>{why.notFit.text}</p>
           </div>
         </div>
+        {!head && (
+          <h2 id="why-title" className="team__title why__title">
+            {why.srTitle}
+          </h2>
+        )}
+        <ul className="grid grid--3" style={{ listStyle: "none" }}>
+          {why.items.map((w) => (
+            <li key={w.title} className="card" style={{ background: "var(--bg)" }}>
+              <h3 style={{ display: "flex", gap: 10, alignItems: "center" }}>
+                <span style={{ color: "var(--accent)" }}>
+                  <Check />
+                </span>
+                {w.title}
+              </h3>
+              <p>{w.text}</p>
+            </li>
+          ))}
+        </ul>
       </div>
     </section>
   );

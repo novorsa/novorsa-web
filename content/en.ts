@@ -15,11 +15,11 @@ export const en: Dict = {
   meta: {
     home: { title: "Process automation and AI for businesses", description: "" },
     solutions: {
-      title: "Solutions",
+      title: "Process automation for sales, HR and finance",
       description: "Automation and AI for sales, HR, finance, operations, procurement and management. Custom business applications.",
     },
     process: {
-      title: "How we work",
+      title: "Business process audit and automation rollout",
       description: "From the first conversation through an audit and a pilot to full rollout. Our six-step approach and FAQ.",
     },
     calculator: {
@@ -31,8 +31,12 @@ export const en: Dict = {
       description: "Novorsa combines experience in business and HR consulting with process automation and AI.",
     },
     apps: {
-      title: "Custom applications",
+      title: "Custom business application development",
       description: "Custom business applications: internal tools, client portals, web and mobile apps connected to your systems.",
+    },
+    caseHr: {
+      title: "Automated recruitment reporting – case study",
+      description: "How a services company with 200 employees got a weekly recruitment overview from its ATS in SharePoint and Microsoft Teams without assembling reports by hand.",
     },
     contact: { title: "Contact", description: "Book a free initial consultation. We will get back to you within two business days." },
     privacy: { title: "Privacy policy", description: "How Novorsa processes personal data from the contact form and the website." },
@@ -87,6 +91,7 @@ export const en: Dict = {
     primaryCta: { label: "Request a consultation", to: "contact" },
     secondaryCta: { label: "How we work", to: "process" },
     note: "The initial consultation is free and without obligation.",
+    departmentsLink: "Choose my department",
     flow: {
       aria: "Example of an automated process: generating sales leads from finding a company to recording it in the CRM",
       top: "Automated process · sales leads",
@@ -121,8 +126,15 @@ export const en: Dict = {
     title: "Automated processing of sales leads",
     text: "A services company with 100 employees. New leads are collected, evaluated, recorded in the CRM and assigned to a salesperson automatically.",
     link: "All case studies",
+    more: {
+      label: "Another example from practice",
+      area: "HR",
+      title: "Automated weekly recruitment reports",
+      text: "A company with 200 employees gets an up-to-date recruitment overview in Microsoft Teams every week, without assembling reports by hand.",
+      link: "Full case study",
+    },
     stats: [
-      { dt: "saved by each salesperson", dd: "5 hours a week" },
+      { dt: "saved by each salesperson (client estimate)", dd: "5 hours a week" },
       { dt: "implementation", dd: "2 days" },
       { dt: "employees", dd: "100" },
     ],
@@ -137,7 +149,7 @@ export const en: Dict = {
       { title: "Approvals across channels", text: "Requests, orders and invoices travel through forwarded emails, messages and other channels, and nobody knows where they got stuck." },
       { title: "Reports that take all day", text: "Management reports are assembled by hand from several sources every month." },
       { title: "Slow replies to clients", text: "Enquiries and leads wait too long for a response and some of them get lost." },
-      { title: "Data that doesn’t match", text: "The same data lives in the CRM, accounting and spreadsheets, and it never quite adds up." },
+      { title: "Data that doesn’t match", text: "The same order shows different data in the CRM, accounting and spreadsheets." },
       { title: "HR and admin", text: "CVs, onboarding and employee requests take up most of people’s day." },
     ],
   },
@@ -205,7 +217,7 @@ export const en: Dict = {
         label: "Sales",
         title: "More qualified leads and a more efficient sales process",
         text: "AI continuously finds and evaluates potential clients and prepares a company analysis and suggested approach. Salespeople focus only on the most promising ones.",
-        examples: ["Lead search and qualification", "Company analysis before first contact", "Automatic CRM entries and follow-ups", "Pipeline overview without manual entry"],
+        examples: ["Lead search and qualification", "Company analysis before first contact", "Automatic CRM entries and next steps", "Overview of sales opportunities without manual entry"],
       },
       {
         id: "hr",
@@ -251,7 +263,7 @@ export const en: Dict = {
     label: "Custom applications",
     title: "Custom business applications",
     teaser: "When off-the-shelf tools aren’t enough, we build an application tailored to your process.",
-    text: "When off-the-shelf tools aren’t enough, we design and build an application tailored to your process. Together with our development partner, we deliver the whole project from design to launch and support.",
+    text: "Together with our development partner, we deliver the whole project from design to launch and support. You have one partner responsible for the entire result.",
     types: [
       { title: "Internal applications", text: "approvals, records, planning and tools for teams" },
       { title: "Client portals", text: "orders, documents and order status for your clients" },
@@ -267,6 +279,7 @@ export const en: Dict = {
     eyebrow: "Custom applications",
     title: "Apps built around your processes",
     lead: "When off-the-shelf tools aren’t enough, we design and build an application tailored to your process. Connected to the systems you already use, with AI where it makes sense.",
+    ctaTitle: "Let’s go through what your application should do.",
     areasEyebrow: "Possibilities",
     areasTitle: "What we can create for you",
     areasLead: "Examples of applications that save companies time and simplify everyday work.",
@@ -340,10 +353,13 @@ export const en: Dict = {
       minutesPerTask: { label: "Time per task (minutes)", hint: "One item, e.g. one invoice" },
       timesPerWeek: { label: "Repetitions per person per week", hint: "" },
       hourlyCost: { label: "Hourly labour cost incl. payroll taxes", hint: "Total cost of labour for the company" },
-      automationShare: { label: "How much can be automated", hint: "A conservative estimate is 50 to 70%" },
+      automationShare: { label: "How much can be automated", hint: "Enter the share of work a system could handle. If you’re not sure, try several scenarios." },
     },
     big: "Capacity freed up per year",
     fte: "Full-time equivalents",
+    fteApprox: "about",
+    fteUnit: "of a full-time role",
+    jump: "Show result",
     value: "Value of freed-up capacity",
     manual: "Current manual work",
     perYear: "/ year",
@@ -361,6 +377,7 @@ export const en: Dict = {
     goal: "Brief",
     solution: "Solution",
     stackAria: "Tools used",
+    detailLink: "Full case study",
     items: [
       {
         area: "Sales",
@@ -376,7 +393,7 @@ export const en: Dict = {
         ],
         result: {
           headline: "5 hours a week",
-          text: "saved by each salesperson on searching, vetting and recording leads.",
+          text: "saved by each salesperson, according to the client’s estimate, on searching, vetting and recording leads.",
         },
         stack: ["Grok bot", "Microsoft 365", "CRM"],
       },
@@ -421,6 +438,7 @@ export const en: Dict = {
       },
       {
         area: "HR",
+        detail: true,
         title: "Automated weekly recruitment reports",
         company: "Services company, 200 employees",
         meta: [{ label: "Implementation", value: "1 week" }],
@@ -439,6 +457,28 @@ export const en: Dict = {
         stack: ["Grok bot", "Microsoft 365", "ATS"],
       },
     ],
+  },
+
+  caseHrPage: {
+    eyebrow: "Case study · HR",
+    lead: "How a services company got an up-to-date recruitment overview every week without assembling reports by hand.",
+    area: "HR and recruitment",
+    areaLabel: "Area",
+    toolsLabel: "Tools",
+    beforeTitle: "Starting point",
+    beforeText: "The recruitment overview was put together by hand from data in the applicant tracking system (ATS). The company wanted these figures regularly and reliably, without manual work.",
+    dataTitle: "Data sources and systems",
+    data: [
+      { strong: "Applicant tracking system (ATS)", text: "position and candidate data via API" },
+      { strong: "SharePoint", text: "report storage and backup of source data" },
+      { strong: "Microsoft Teams", text: "summary report for a selected team" },
+    ],
+    outputTitle: "What the weekly report contains",
+    outputs: ["Open positions", "Number of candidates", "Recruitment process stages", "Pending feedback from hiring managers", "New starters", "Hiring success rate"],
+    fitTitle: "Who this kind of solution is for",
+    fitText: "Companies that fill positions regularly and use an applicant tracking system. We can prepare a similar weekly report from other systems too, such as a CRM or accounting software.",
+    back: "All successful projects",
+    ctaTitle: "Want a similar overview in your company?",
   },
 
   integrations: {
@@ -468,7 +508,7 @@ export const en: Dict = {
     eyebrow: "Next",
     title: "What are you interested in?",
     items: [
-      { to: "process", label: "How we work", title: "From conversation to solution in 6 steps", text: "We start with a small pilot and only continue when it delivers results." },
+      { to: "process", label: "How we work", title: "From conversation to solution in 6 steps", text: "After the first conversation, we propose the scope of an audit. From it, we choose the first pilot." },
       { to: "calculator", label: "Calculator", title: "How much time does your team spend on manual work?", text: "Quantify one process in a minute and see how much capacity you could free up." },
       { to: "about", label: "About us", title: "Business first, technology second", text: "Who is behind Novorsa, and when we are not the right fit for you." },
     ],

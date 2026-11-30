@@ -24,6 +24,9 @@ export function Hero({ lang }: { lang: Lang }) {
             </a>
           </div>
           <p className="hero__note">{hero.note}</p>
+          <a className="hero__dept" href="#oddelenia">
+            {hero.departmentsLink} <ArrowRight size={16} />
+          </a>
         </div>
 
         <figure className="flow" aria-label={flow.aria}>
@@ -33,7 +36,7 @@ export function Hero({ lang }: { lang: Lang }) {
           </div>
           <ol className="flow__steps">
             {flow.steps.map((s, i) => (
-              <li key={s.title} className={`flow__step flow__step--${s.kind}`} style={{ animationDelay: `${i * 0.12}s` }}>
+              <li key={s.title} className={`flow__step flow__step--${s.kind}${i === 1 || i === 3 ? " flow__step--extra" : ""}`} style={{ animationDelay: `${i * 0.12}s` }}>
                 <span className="flow__node" aria-hidden="true">
                   {s.kind === "done" && <span className="flow__ring" />}
                 </span>

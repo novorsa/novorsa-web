@@ -15,11 +15,11 @@ export const cz: Dict = {
   meta: {
     home: { title: "Automatizace procesů a AI pro firmy", description: "" },
     solutions: {
-      title: "Řešení",
+      title: "Automatizace procesů pro obchod, HR a finance",
       description: "Automatizace a AI pro obchod, HR, finance, provoz, nákup a vedení firmy. Firemní aplikace na míru.",
     },
     process: {
-      title: "Jak pracujeme",
+      title: "Audit firemních procesů a zavedení automatizace",
       description: "Od úvodního rozhovoru přes audit a pilot až po zavedení. Postup v šesti krocích a časté otázky.",
     },
     calculator: {
@@ -31,8 +31,12 @@ export const cz: Dict = {
       description: "Novorsa spojuje praxi v ekonomickém a HR poradenství s automatizací procesů a AI.",
     },
     apps: {
-      title: "Aplikace na míru",
+      title: "Vývoj firemních aplikací na míru",
       description: "Firemní aplikace na míru: interní nástroje, klientské portály, webové a mobilní aplikace napojené na vaše systémy.",
+    },
+    caseHr: {
+      title: "Automatický reporting z náboru – případová studie",
+      description: "Jak firma v oblasti služeb s 200 zaměstnanci získala týdenní přehled o náboru z ATS v SharePointu a Microsoft Teams bez ručního skládání reportů.",
     },
     contact: { title: "Kontakt", description: "Domluvte si úvodní konzultaci zdarma. Ozveme se do dvou pracovních dnů." },
     privacy: { title: "Ochrana osobních údajů", description: "Jak Novorsa zpracovává osobní údaje z kontaktního formuláře a webu." },
@@ -87,6 +91,7 @@ export const cz: Dict = {
     primaryCta: { label: "Požádat o konzultaci", to: "contact" },
     secondaryCta: { label: "Jak pracujeme", to: "process" },
     note: "Úvodní konzultace je zdarma a nezávazná.",
+    departmentsLink: "Vybrat moje oddělení",
     flow: {
       aria: "Příklad automatizovaného procesu: generování obchodních leadů od vyhledání firmy po zápis do CRM",
       top: "Automatizovaný proces · obchodní leady",
@@ -121,8 +126,15 @@ export const cz: Dict = {
     title: "Automatizované zpracování obchodních leadů",
     text: "Firma v oblasti služeb se 100 zaměstnanci. Nové leady se samy shromáždí, vyhodnotí, zapíšou do CRM a přidělí obchodníkovi.",
     link: "Všechny úspěšné projekty",
+    more: {
+      label: "Další příklad z praxe",
+      area: "HR",
+      title: "Automatické týdenní reporty z náboru",
+      text: "Firma s 200 zaměstnanci má každý týden aktuální přehled o náboru v Microsoft Teams, bez ručního skládání reportů.",
+      link: "Celá případová studie",
+    },
     stats: [
-      { dt: "ušetří každý obchodník", dd: "5 hodin týdně" },
+      { dt: "ušetří každý obchodník (odhad klienta)", dd: "5 hodin týdně" },
       { dt: "implementace", dd: "2 dny" },
       { dt: "zaměstnanců", dd: "100" },
     ],
@@ -205,7 +217,7 @@ export const cz: Dict = {
         label: "Obchod",
         title: "Více kvalifikovaných leadů a efektivnější obchodní proces",
         text: "AI průběžně vyhledává a vyhodnocuje potenciální klienty, připraví analýzu firmy a návrh postupu. Obchodník se věnuje jen těm nejperspektivnějším.",
-        examples: ["Vyhledávání a kvalifikace leadů", "Analýza firmy před prvním kontaktem", "Automatický zápis a follow-up v CRM", "Přehled obchodních příležitostí bez ručního zadávání"],
+        examples: ["Vyhledávání a kvalifikace leadů", "Analýza firmy před prvním kontaktem", "Automatický zápis a další kroky v CRM", "Přehled obchodních příležitostí bez ručního zadávání"],
       },
       {
         id: "hr",
@@ -251,7 +263,7 @@ export const cz: Dict = {
     label: "Aplikace na míru",
     title: "Firemní aplikace na míru",
     teaser: "Když hotové nástroje nestačí, vyvineme aplikaci přesně pro váš proces.",
-    text: "Když hotové nástroje nestačí, navrhneme a vyvineme aplikaci přesně pro váš proces. Společně s naším vývojovým partnerem zajistíme celý projekt od návrhu až po spuštění a podporu.",
+    text: "Společně s naším vývojovým partnerem zajistíme celý projekt od návrhu až po spuštění a podporu. Máte jednoho partnera, který odpovídá za celý výsledek.",
     types: [
       { title: "Interní aplikace", text: "schvalování, evidence, plánování a nástroje pro týmy" },
       { title: "Klientské portály", text: "objednávky, dokumenty a stav zakázek pro vaše klienty" },
@@ -267,6 +279,7 @@ export const cz: Dict = {
     eyebrow: "Aplikace na míru",
     title: "Aplikace pro vaše procesy",
     lead: "Když hotové nástroje nestačí, navrhneme a vyvineme aplikaci přesně pro váš proces. Napojenou na systémy, které už používáte, s AI tam, kde dává smysl.",
+    ctaTitle: "Projděme si, co má vaše aplikace řešit.",
     areasEyebrow: "Možnosti",
     areasTitle: "Co pro vás umíme vytvořit",
     areasLead: "Příklady aplikací, které firmám šetří čas a zjednodušují každodenní práci.",
@@ -340,10 +353,13 @@ export const cz: Dict = {
       minutesPerTask: { label: "Kolik minut trvá jeden úkol", hint: "Jedno zpracování, např. jedna faktura" },
       timesPerWeek: { label: "Počet opakování na osobu za týden", hint: "" },
       hourlyCost: { label: "Cena hodiny práce včetně odvodů", hint: "Celková cena práce pro firmu" },
-      automationShare: { label: "Kolik se dá automatizovat", hint: "Konzervativní odhad je 50 až 70 %" },
+      automationShare: { label: "Kolik se dá automatizovat", hint: "Zadejte podíl práce, který by systém zvládl. Pokud ho neznáte, zkuste více scénářů." },
     },
     big: "Uvolněná kapacita ročně",
     fte: "Ekvivalent úvazků",
+    fteApprox: "přibližně",
+    fteUnit: "plného úvazku",
+    jump: "Zobrazit výsledek",
     value: "Hodnota uvolněné kapacity",
     manual: "Současná ruční práce",
     perYear: "/ rok",
@@ -361,6 +377,7 @@ export const cz: Dict = {
     goal: "Zadání",
     solution: "Řešení",
     stackAria: "Použité nástroje",
+    detailLink: "Celá případová studie",
     items: [
       {
         area: "Obchod",
@@ -376,7 +393,7 @@ export const cz: Dict = {
         ],
         result: {
           headline: "5 hodin týdně",
-          text: "ušetří každý obchodník na vyhledávání, prověřování a zapisování leadů.",
+          text: "ušetří podle odhadu klienta každý obchodník na vyhledávání, prověřování a zapisování leadů.",
         },
         stack: ["Grok bot", "Microsoft 365", "CRM"],
       },
@@ -421,6 +438,7 @@ export const cz: Dict = {
       },
       {
         area: "HR",
+        detail: true,
         title: "Automatické týdenní reporty z náboru",
         company: "Firma v oblasti služeb, 200 zaměstnanců",
         meta: [{ label: "Implementace", value: "1 týden" }],
@@ -428,17 +446,39 @@ export const cz: Dict = {
         steps: [
           "Napojení na ATS přes API",
           "Týdenní vyhodnocení otevřených pozic, kandidátů a fází náboru",
-          "Reporty pro HR: otevřené pozice, počet kandidátů, fáze procesu, čekající feedback od hiring manažerů, nástupy a úspěšnost náboru",
+          "Reporty pro HR: otevřené pozice, počet kandidátů, fáze procesu, čekající vyjádření vedoucích, kteří obsazují pozice, nástupy a úspěšnost náboru",
           "Uložení reportů na SharePoint a záloha zdrojových dat",
           "Souhrnný report pro vybraný tým přímo v\u00a0kanálu Microsoft Teams",
         ],
         result: {
           headline: "Přehled náboru každý týden",
-          text: "HR i vedení mají každý týden aktuální čísla o\u00a0náboru na jednom místě. Je vidět, kde proces stojí, kde se čeká na feedback od hiring manažera a\u00a0jaká je úspěšnost náboru. Bez ručního skládání reportů.",
+          text: "HR i vedení mají každý týden aktuální čísla o\u00a0náboru na jednom místě. Je vidět, kde proces stojí, kde se čeká na vyjádření vedoucího, který obsazuje pozici, a\u00a0jaká je úspěšnost náboru. Bez ručního skládání reportů.",
         },
         stack: ["Grok bot", "Microsoft 365", "ATS"],
       },
     ],
+  },
+
+  caseHrPage: {
+    eyebrow: "Případová studie · HR",
+    lead: "Jak firma v oblasti služeb získala každý týden aktuální přehled o náboru bez ručního skládání reportů.",
+    area: "HR a nábor",
+    areaLabel: "Oblast",
+    toolsLabel: "Nástroje",
+    beforeTitle: "Výchozí stav",
+    beforeText: "Přehled o stavu náboru se skládal ručně z údajů v náborovém systému (ATS). Firma chtěla mít tato čísla pravidelně a spolehlivě, bez ruční práce.",
+    dataTitle: "Zdroje údajů a systémy",
+    data: [
+      { strong: "Náborový systém (ATS)", text: "údaje o pozicích a kandidátech přes API" },
+      { strong: "SharePoint", text: "ukládání reportů a záloha zdrojových dat" },
+      { strong: "Microsoft Teams", text: "souhrnný report pro vybraný tým" },
+    ],
+    outputTitle: "Co obsahuje týdenní report",
+    outputs: ["Otevřené pozice", "Počet kandidátů", "Fáze náborového procesu", "Čekající vyjádření vedoucích", "Nástupy", "Úspěšnost náboru"],
+    fitTitle: "Pro koho je takové řešení",
+    fitText: "Pro firmy, které pravidelně obsazují pozice a používají náborový systém. Podobný týdenní report umíme připravit i z jiných systémů, například z CRM nebo účetnictví.",
+    back: "Všechny úspěšné projekty",
+    ctaTitle: "Chcete podobný přehled i ve vaší firmě?",
   },
 
   integrations: {
@@ -468,7 +508,7 @@ export const cz: Dict = {
     eyebrow: "Dále",
     title: "Co vás zajímá?",
     items: [
-      { to: "process", label: "Jak pracujeme", title: "Od rozhovoru k řešení v 6 krocích", text: "Začínáme malým pilotem a pokračujeme, jen když přináší výsledek." },
+      { to: "process", label: "Jak pracujeme", title: "Od rozhovoru k řešení v 6 krocích", text: "Po úvodním rozhovoru navrhneme rozsah auditu. Z něj vybereme první pilot." },
       { to: "calculator", label: "Kalkulačka", title: "Kolik času vám zabírá ruční práce?", text: "Vyčíslete jeden proces za minutu a uvidíte, jakou kapacitu můžete uvolnit." },
       { to: "about", label: "O nás", title: "Nejdřív byznys, pak technologie", text: "Kdo za Novorsou stojí a kdy pro vás naopak nejsme vhodní." },
     ],

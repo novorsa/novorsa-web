@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import { Hero } from "@/components/marketing/Hero";
 import { CaseTeaser } from "@/components/marketing/CaseTeaser";
-import { Outcomes, Pains, TrustStrip } from "@/components/marketing/Sections";
+import { Pains, TrustStrip } from "@/components/marketing/Sections";
 import { BeforeAfter, CtaBand, ExploreLinks, SolutionsTeaser } from "@/components/marketing/Blocks";
 import { langFrom, pageMetadata, type LangParams } from "@/lib/seo";
 
@@ -16,10 +16,9 @@ export default async function HomePage(props: LangParams) {
       <Hero lang={lang} />
       <TrustStrip lang={lang} />
       <CaseTeaser lang={lang} />
+      <SolutionsTeaser lang={lang} />
       <Pains lang={lang} />
       <BeforeAfter lang={lang} />
-      <Outcomes lang={lang} />
-      <SolutionsTeaser lang={lang} />
       <ExploreLinks lang={lang} />
       <CtaBand lang={lang} />
     </>

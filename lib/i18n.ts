@@ -24,6 +24,7 @@ export const routes = {
   calculator: { sk: "kalkulacka", cz: "kalkulacka", en: "calculator" },
   about: { sk: "o-nas", cz: "o-nas", en: "about" },
   contact: { sk: "kontakt", cz: "kontakt", en: "contact" },
+  caseHr: { sk: "reporting-naboru", cz: "reporting-naboru", en: "recruitment-reporting" },
   privacy: { sk: "ochrana-osobnych-udajov", cz: "ochrana-osobnich-udaju", en: "privacy" },
   cookies: { sk: "cookies", cz: "cookies", en: "cookies" },
 } as const satisfies Record<string, Record<Lang, string>>;

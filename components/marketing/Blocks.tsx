@@ -19,14 +19,14 @@ export function PageHero({ eyebrow, title, lead }: { eyebrow: string; title: str
 }
 
 /** Výzva na konzultáciu na konci stránok. */
-export function CtaBand({ lang }: { lang: Lang }) {
+export function CtaBand({ lang, title }: { lang: Lang; title?: string }) {
   const { cta } = getDict(lang);
   return (
     <section className="cta-band" aria-labelledby="cta-title">
       <div className="container cta-band__inner">
         <div>
           <h2 id="cta-title" className="cta-band__title">
-            {cta.title}
+            {title ?? cta.title}
           </h2>
           <p>{cta.text}</p>
         </div>
@@ -42,7 +42,7 @@ export function CtaBand({ lang }: { lang: Lang }) {
 export function SolutionsTeaser({ lang }: { lang: Lang }) {
   const { solutions, customApps, ui } = getDict(lang);
   return (
-    <section className="section" aria-labelledby="teaser-title">
+    <section id="oddelenia" className="section" aria-labelledby="teaser-title">
       <div className="container">
         <SectionHead eyebrow={solutions.eyebrow} title={solutions.title} lead={solutions.lead} id="teaser-title" />
         <ul className="grid grid--3" style={{ listStyle: "none" }}>
@@ -183,16 +183,6 @@ export function ContactSection({ lang }: { lang: Lang }) {
               </>
             )}
           </p>
-          <p className="contact__company">
-            {site.company.name}
-            <br />
-            {site.company.street}, {site.company.city}
-            {lang !== "sk" && `, ${t.site.country}`}
-            <br />
-            {contact.companyId} {site.company.ico}
-            <br />
-            {register.charAt(0).toUpperCase() + register.slice(1)}
-          </p>
         </div>
         <ContactForm
           lang={lang}
@@ -202,6 +192,16 @@ export function ContactSection({ lang }: { lang: Lang }) {
           projectsHref={path(lang, "solutions", "ukazky")}
           calculatorHref={path(lang, "calculator")}
         />
+        <p className="contact__company">
+          {site.company.name}
+          <br />
+          {site.company.street}, {site.company.city}
+          {lang !== "sk" && `, ${t.site.country}`}
+          <br />
+          {contact.companyId} {site.company.ico}
+          <br />
+          {register.charAt(0).toUpperCase() + register.slice(1)}
+        </p>
       </div>
     </section>
   );

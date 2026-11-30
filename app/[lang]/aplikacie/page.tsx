@@ -18,7 +18,7 @@ export default async function AppsPage(props: LangParams) {
       <AppsAreas lang={lang} />
       <AppsProcess lang={lang} />
       <AppsFaq lang={lang} />
-      <CtaBand lang={lang} />
+      <CtaBand lang={lang} title={a.ctaTitle} />
     </>
   );
 }

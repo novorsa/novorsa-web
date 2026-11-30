@@ -28,6 +28,17 @@ export function CaseTeaser({ lang }: { lang: Lang }) {
             ))}
           </dl>
         </div>
+        <a className="teaser-more" href={path(lang, "caseHr")}>
+          <span className="teaser-more__label">{c.more.label}</span>
+          <span className="teaser-more__body">
+            <span className="badge badge--accent">{c.more.area}</span>
+            <strong>{c.more.title}</strong>
+            <span className="teaser-more__text">{c.more.text}</span>
+          </span>
+          <span className="link-card__more">
+            {c.more.link} <ArrowRight size={16} />
+          </span>
+        </a>
       </div>
     </section>
   );

@@ -63,9 +63,16 @@ export function RoiCalculator({ t, ctaHref }: { t: Dict["roi"]; ctaHref: string 
             </div>
           );
         })}
+        <a className="roi__jump" href="#roi-vysledok">
+          <span className="roi__jump-val">
+            <span>{t.big}</span>
+            <strong>{f.hours(r.automatableHours)}</strong>
+          </span>
+          <span className="roi__jump-cta">{t.jump} ↓</span>
+        </a>
       </form>
 
-      <div className="roi__result" aria-live="polite">
+      <div id="roi-vysledok" className="roi__result" aria-live="polite">
         <div className="roi__big">
           <span>{t.big}</span>
           <strong>{f.hours(r.automatableHours)}</strong>
@@ -73,7 +80,9 @@ export function RoiCalculator({ t, ctaHref }: { t: Dict["roi"]; ctaHref: string 
         <dl className="roi__rows">
           <div>
             <dt>{t.fte}</dt>
-            <dd>{f.fte(r.fte)} FTE</dd>
+            <dd>
+              {t.fteApprox} {f.fte(r.fte)} {t.fteUnit}
+            </dd>
           </div>
           <div>
             <dt>{t.value}</dt>

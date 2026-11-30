@@ -19,11 +19,11 @@ export const sk = {
   meta: {
     home: { title: "Automatizácia procesov a AI pre firmy", description: "" },
     solutions: {
-      title: "Riešenia",
+      title: "Automatizácia procesov pre obchod, HR a financie",
       description: "Automatizácia a AI pre obchod, HR, financie, prevádzku, nákup a vedenie firmy. Firemné aplikácie na mieru.",
     },
     process: {
-      title: "Ako pracujeme",
+      title: "Audit firemných procesov a zavedenie automatizácie",
       description: "Od úvodného rozhovoru cez audit a pilot až po zavedenie. Postup v šiestich krokoch a časté otázky.",
     },
     calculator: {
@@ -35,8 +35,12 @@ export const sk = {
       description: "Novorsa spája prax v ekonomickom a HR poradenstve s automatizáciou procesov a AI.",
     },
     apps: {
-      title: "Aplikácie na mieru",
+      title: "Vývoj firemných aplikácií na mieru",
       description: "Firemné aplikácie na mieru: interné nástroje, klientske portály, webové a mobilné aplikácie napojené na vaše systémy.",
+    },
+    caseHr: {
+      title: "Automatický reporting z náboru – prípadová štúdia",
+      description: "Ako firma v oblasti služieb s 200 zamestnancami získala týždenný prehľad o nábore z ATS v SharePointe a Microsoft Teams bez ručného skladania reportov.",
     },
     contact: { title: "Kontakt", description: "Dohodnite si úvodnú konzultáciu zadarmo. Ozveme sa do dvoch pracovných dní." },
     privacy: { title: "Ochrana osobných údajov", description: "Ako Novorsa spracúva osobné údaje z kontaktného formulára a webu." },
@@ -91,6 +95,7 @@ export const sk = {
     primaryCta: { label: "Požiadať o konzultáciu", to: "contact" } as Link,
     secondaryCta: { label: "Ako pracujeme", to: "process" } as Link,
     note: "Úvodná konzultácia je zadarmo a nezáväzná.",
+    departmentsLink: "Vybrať moje oddelenie",
     flow: {
       aria: "Príklad automatizovaného procesu: generovanie obchodných leadov od vyhľadania firmy po zápis do CRM",
       top: "Automatizovaný proces · obchodné leady",
@@ -100,7 +105,7 @@ export const sk = {
         { title: "Analýza spoločnosti", meta: "finančné zdravie · história · plánované aktivity", tag: "AI", kind: "ai" },
         { title: "Schválenie obchodníkom", meta: "vyhodnotenie leadu jedným kliknutím", tag: "človek", kind: "human" },
         { title: "Príprava podkladov a postupu", meta: "profil firmy · návrh oslovenia", tag: "AI", kind: "ai" },
-        { title: "Zápis do CRM", meta: "kompletná história a tracking", tag: "hotovo", kind: "done" },
+        { title: "Zápis do CRM", meta: "história oslovení a ďalších krokov", tag: "hotovo", kind: "done" },
       ] as { title: string; meta: string; tag: string; kind: "ai" | "human" | "done" }[],
       stats: [
         { strong: "Automatické vyhľadávanie", text: "beží priebežne" },
@@ -125,8 +130,15 @@ export const sk = {
     title: "Automatizované spracovanie obchodných leadov",
     text: "Firma v oblasti služieb so 100 zamestnancami. Nové leady sa samé zozbierajú, vyhodnotia, zapíšu do CRM a priradia obchodníkovi.",
     link: "Všetky úspešné projekty",
+    more: {
+      label: "Ďalší príklad z praxe",
+      area: "HR",
+      title: "Automatické týždenné reporty z náboru",
+      text: "Firma s 200 zamestnancami má každý týždeň aktuálny prehľad o nábore v Microsoft Teams, bez ručného skladania reportov.",
+      link: "Celá prípadová štúdia",
+    },
     stats: [
-      { dt: "ušetrí každý obchodník", dd: "5 hodín týždenne" },
+      { dt: "ušetrí každý obchodník (odhad klienta)", dd: "5 hodín týždenne" },
       { dt: "implementácia", dd: "2 dni" },
       { dt: "zamestnancov", dd: "100" },
     ],
@@ -141,7 +153,7 @@ export const sk = {
       { title: "Schvaľovanie rôznymi kanálmi", text: "Žiadosti, objednávky a faktúry putujú cez preposielané e-maily, správy a ďalšie kanály a nikto nevie, kde sa zasekli." },
       { title: "Reporty na celý deň", text: "Prehľady pre vedenie sa každý mesiac skladajú ručne z niekoľkých zdrojov." },
       { title: "Pomalá odpoveď klientom", text: "Dopyty a leady čakajú na reakciu príliš dlho a časť z nich sa stratí." },
-      { title: "Údaje, ktoré si odporujú", text: "Rovnaké údaje žijú v CRM, účtovníctve a tabuľkách a navzájom nesedia." },
+      { title: "Údaje, ktoré si odporujú", text: "Tá istá zákazka má v CRM, účtovníctve a tabuľkách rozdielne údaje." },
       { title: "HR a administratíva", text: "Životopisy, nástupy a žiadosti zamestnancov zaberajú ľuďom väčšinu dňa." },
     ],
   },
@@ -209,7 +221,7 @@ export const sk = {
         label: "Obchod",
         title: "Viac kvalifikovaných leadov a efektívnejší obchodný proces",
         text: "AI priebežne vyhľadáva a vyhodnocuje potenciálnych klientov, pripraví analýzu firmy a návrh postupu. Obchodník sa venuje len tým najperspektívnejším.",
-        examples: ["Vyhľadávanie a kvalifikácia leadov", "Analýza firmy pred prvým kontaktom", "Automatický zápis a follow-up v CRM", "Prehľad pipeline bez ručného zápisu"],
+        examples: ["Vyhľadávanie a kvalifikácia leadov", "Analýza firmy pred prvým kontaktom", "Automatický zápis a ďalšie kroky v CRM", "Prehľad obchodných príležitostí bez ručného prepisovania"],
       },
       {
         id: "hr",
@@ -255,7 +267,7 @@ export const sk = {
     label: "Aplikácie na mieru",
     title: "Firemné aplikácie na mieru",
     teaser: "Keď hotové nástroje nestačia, vyvinieme aplikáciu presne pre váš proces.",
-    text: "Keď hotové nástroje nestačia, navrhneme a vyvinieme aplikáciu presne pre váš proces. Spolu s naším vývojovým partnerom zabezpečíme celý projekt od návrhu až po spustenie a podporu.",
+    text: "Spolu s naším vývojovým partnerom zabezpečíme celý projekt od návrhu až po spustenie a podporu. Máte jedného partnera, ktorý zodpovedá za celý výsledok.",
     types: [
       { title: "Interné aplikácie", text: "schvaľovanie, evidencie, plánovanie a nástroje pre tímy" },
       { title: "Klientske portály", text: "objednávky, dokumenty a stav zákaziek pre vašich klientov" },
@@ -271,6 +283,7 @@ export const sk = {
     eyebrow: "Aplikácie na mieru",
     title: "Aplikácie pre vaše procesy",
     lead: "Keď hotové nástroje nestačia, navrhneme a vyvinieme aplikáciu presne pre váš proces. Napojenú na systémy, ktoré už používate, s AI tam, kde dáva zmysel.",
+    ctaTitle: "Prejdime si, čo má vaša aplikácia riešiť.",
     areasEyebrow: "Možnosti",
     areasTitle: "Čo vieme pre vás vytvoriť",
     areasLead: "Príklady aplikácií, ktoré firmám šetria čas a zjednodušujú každodennú prácu.",
@@ -344,10 +357,13 @@ export const sk = {
       minutesPerTask: { label: "Koľko minút trvá jedna úloha", hint: "Jedno spracovanie, napr. jedna faktúra" },
       timesPerWeek: { label: "Koľkokrát týždenne ju robí jeden človek", hint: "Opakovania na osobu za týždeň" },
       hourlyCost: { label: "Cena hodiny práce vrátane odvodov", hint: "Celková cena práce pre firmu" },
-      automationShare: { label: "Koľko sa dá automatizovať", hint: "Konzervatívny odhad je 50 až 70 %" },
+      automationShare: { label: "Koľko sa dá automatizovať", hint: "Zadajte podiel práce, ktorý by systém zvládol. Ak ho nepoznáte, skúste viac scenárov." },
     },
     big: "Uvoľnená kapacita ročne",
     fte: "Ekvivalent úväzkov",
+    fteApprox: "približne",
+    fteUnit: "plného úväzku",
+    jump: "Zobraziť výsledok",
     value: "Hodnota uvoľnenej kapacity",
     manual: "Súčasná ručná práca",
     perYear: "/ rok",
@@ -365,6 +381,7 @@ export const sk = {
     goal: "Zadanie",
     solution: "Riešenie",
     stackAria: "Použité nástroje",
+    detailLink: "Celá prípadová štúdia",
     items: [
       {
         area: "Obchod",
@@ -380,7 +397,7 @@ export const sk = {
         ],
         result: {
           headline: "5 hodín týždenne",
-          text: "ušetrí každý obchodník na vyhľadávaní, preverovaní a zapisovaní leadov.",
+          text: "ušetrí podľa odhadu klienta každý obchodník na vyhľadávaní, preverovaní a zapisovaní leadov.",
         },
         stack: ["Grok bot", "Microsoft 365", "CRM"],
       },
@@ -425,6 +442,7 @@ export const sk = {
       },
       {
         area: "HR",
+        detail: true,
         title: "Automatické týždenné reporty z náboru",
         company: "Firma v oblasti služieb, 200 zamestnancov",
         meta: [{ label: "Implementácia", value: "1 týždeň" }],
@@ -432,17 +450,39 @@ export const sk = {
         steps: [
           "Napojenie na ATS cez API",
           "Týždenné vyhodnotenie otvorených pozícií, kandidátov a fáz náboru",
-          "Reporty pre HR: otvorené pozície, počet kandidátov, fázy procesu, čakajúci feedback od hiring manažérov, nástupy a úspešnosť náboru",
+          "Reporty pre HR: otvorené pozície, počet kandidátov, fázy procesu, čakajúce vyjadrenia vedúcich, ktorí obsadzujú pozície, nástupy a úspešnosť náboru",
           "Uloženie reportov na SharePoint a záloha zdrojových dát",
           "Súhrnný report pre vybraný tím priamo v\u00a0kanáli Microsoft Teams",
         ],
         result: {
           headline: "Prehľad náboru každý týždeň",
-          text: "HR aj vedenie majú každý týždeň aktuálne čísla o\u00a0nábore na jednom mieste. Je vidieť, kde proces stojí, kde sa čaká na feedback od hiring manažéra a\u00a0aká je úspešnosť náboru. Bez ručného skladania reportov.",
+          text: "HR aj vedenie majú každý týždeň aktuálne čísla o\u00a0nábore na jednom mieste. Je vidieť, kde proces stojí, kde sa čaká na vyjadrenie vedúceho, ktorý obsadzuje pozíciu, a\u00a0aká je úspešnosť náboru. Bez ručného skladania reportov.",
         },
         stack: ["Grok bot", "Microsoft 365", "ATS"],
       },
     ],
+  },
+
+  caseHrPage: {
+    eyebrow: "Prípadová štúdia · HR",
+    lead: "Ako firma v oblasti služieb získala každý týždeň aktuálny prehľad o nábore bez ručného skladania reportov.",
+    area: "HR a nábor",
+    areaLabel: "Oblasť",
+    toolsLabel: "Nástroje",
+    beforeTitle: "Východisko",
+    beforeText: "Prehľad o stave náboru sa skladal ručne z údajov v náborovom systéme (ATS). Firma chcela mať tieto čísla pravidelne a spoľahlivo, bez ručnej práce.",
+    dataTitle: "Zdroje údajov a systémy",
+    data: [
+      { strong: "Náborový systém (ATS)", text: "údaje o pozíciách a kandidátoch cez API" },
+      { strong: "SharePoint", text: "ukladanie reportov a záloha zdrojových dát" },
+      { strong: "Microsoft Teams", text: "súhrnný report pre vybraný tím" },
+    ],
+    outputTitle: "Čo obsahuje týždenný report",
+    outputs: ["Otvorené pozície", "Počet kandidátov", "Fázy náborového procesu", "Čakajúce vyjadrenia vedúcich", "Nástupy", "Úspešnosť náboru"],
+    fitTitle: "Pre koho je takéto riešenie",
+    fitText: "Pre firmy, ktoré pravidelne obsadzujú pozície a používajú náborový systém. Podobný týždenný report vieme pripraviť aj z iných systémov, napríklad z CRM alebo účtovníctva.",
+    back: "Všetky úspešné projekty",
+    ctaTitle: "Chcete podobný prehľad aj vo vašej firme?",
   },
 
   integrations: {
@@ -472,7 +512,7 @@ export const sk = {
     eyebrow: "Ďalej",
     title: "Čo vás zaujíma?",
     items: [
-      { to: "process", label: "Ako pracujeme", title: "Od rozhovoru po riešenie v 6 krokoch", text: "Začíname malým pilotom a pokračujeme, len keď prináša výsledok." },
+      { to: "process", label: "Ako pracujeme", title: "Od rozhovoru po riešenie v 6 krokoch", text: "Po úvodnom rozhovore navrhneme rozsah auditu. Z neho vyberieme prvý pilot." },
       { to: "calculator", label: "Kalkulačka", title: "Koľko času vám berie ručná práca?", text: "Vyčíslite jeden proces za minútu a uvidíte, akú kapacitu môžete uvoľniť." },
       { to: "about", label: "O nás", title: "Najprv biznis, potom technológia", text: "Kto za Novorsou stojí a kedy pre vás naopak nie sme vhodní." },
     ] as { to: RouteKey; label: string; title: string; text: string }[],
