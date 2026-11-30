@@ -273,7 +273,7 @@ export const cz: Dict = {
     areas: [
       { title: "Interní nástroje", text: "Pro týmy, které dnes pracují v tabulkách a e-mailech.", items: ["Plánování a řízení týmů", "Onboarding nových zaměstnanců", "Interní portály", "Ticketovací systémy"] },
       { title: "Portály pro klienty a partnery", text: "Klienti a partneři najdou, co potřebují, bez telefonátů a e-mailů.", items: ["Objednávkové systémy", "Ticketovací systémy", "Stav a řízení zakázek", "Partnerské portály"] },
-      { title: "Schvalování, žádosti a evidence", text: "Každá žádost má jasný postup a nic se neztratí.", items: ["Systém objednávek a schvalování výdajů", "Žádosti zaměstnanců", "Evidence dokladů a smluv", "Notifikační systém"] },
+      { title: "Schvalování, žádosti a evidence", text: "Každá žádost má jasný postup a nic se neztratí.", items: ["Objednávky a výdaje", "Žádosti zaměstnanců", "Evidence dokladů a smluv", "Notifikační systém"] },
       { title: "Přehledy a reporting", text: "Čísla z různých systémů na jednom místě.", items: ["Reporting pro vedení", "Přehledy pro týmy", "Automatické reporty", "Propojení dat z CRM a ERP"] },
     ],
     processEyebrow: "Postup",

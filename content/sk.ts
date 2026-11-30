@@ -277,7 +277,7 @@ export const sk = {
     areas: [
       { title: "Interné nástroje", text: "Pre tímy, ktoré dnes pracujú v tabuľkách a e-mailoch.", items: ["Plánovanie a riadenie tímov", "Onboarding nových zamestnancov", "Interné portály", "Tiketovacie systémy"] },
       { title: "Portály pre klientov a partnerov", text: "Klienti a partneri nájdu, čo potrebujú, bez telefonátov a e-mailov.", items: ["Objednávkové systémy", "Tiketovacie systémy", "Stav a riadenie zákaziek", "Partnerské portály"] },
-      { title: "Schvaľovanie, žiadosti a evidencia", text: "Každá žiadosť má jasný postup a nič sa nestratí.", items: ["Systém objednávok a schvaľovanie výdavkov", "Žiadosti zamestnancov", "Evidencia dokladov a zmlúv", "Notifikačný systém"] },
+      { title: "Schvaľovanie, žiadosti a evidencia", text: "Každá žiadosť má jasný postup a nič sa nestratí.", items: ["Objednávky a výdavky", "Žiadosti zamestnancov", "Evidencia dokladov a zmlúv", "Notifikačný systém"] },
       { title: "Prehľady a reporting", text: "Čísla z rôznych systémov na jednom mieste.", items: ["Reporting pre vedenie", "Prehľady pre tímy", "Automatické reporty", "Spojenie dát z CRM a ERP"] },
     ],
     processEyebrow: "Postup",

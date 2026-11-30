@@ -1511,3 +1511,11 @@ h4 {
     grid-template-columns: repeat(2, minmax(0, 1fr));
   }
 }
+.igroups--2 .igroup .chip {
+  padding: 0 13px;
+}
+@media (min-width: 900px) and (max-width: 1365px) {
+  .igroups--2 .igroup {
+    padding: 26px;
+  }
+}

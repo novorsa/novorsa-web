@@ -273,7 +273,7 @@ export const en: Dict = {
     areas: [
       { title: "Internal tools", text: "For teams that currently work in spreadsheets and emails.", items: ["Team planning and management", "Onboarding of new employees", "Internal portals", "Ticketing systems"] },
       { title: "Client and partner portals", text: "Clients and partners find what they need without calls and emails.", items: ["Ordering systems", "Ticketing systems", "Order status and management", "Partner portals"] },
-      { title: "Approvals, requests and records", text: "Every request follows a clear path and nothing gets lost.", items: ["Ordering and expense approval system", "Employee requests", "Invoice and contract records", "Notification system"] },
+      { title: "Approvals, requests and records", text: "Every request follows a clear path and nothing gets lost.", items: ["Orders and expenses", "Employee requests", "Invoice and contract records", "Notification system"] },
       { title: "Overviews and reporting", text: "Numbers from different systems in one place.", items: ["Management reporting", "Team dashboards", "Automated reports", "Combined data from CRM and ERP"] },
     ],
     processEyebrow: "Approach",
