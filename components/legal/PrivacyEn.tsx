@@ -106,6 +106,7 @@ export function PrivacyEn() {
         </p>
 
         <h2>Your rights</h2>
+        <p>You have the right:</p>
         <ul>
           <li>to request access to your data, its rectification or erasure,</li>
           <li>to restrict processing or object to it, in particular where processing is based on legitimate interest,</li>

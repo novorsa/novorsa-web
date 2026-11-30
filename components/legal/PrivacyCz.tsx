@@ -103,6 +103,7 @@ export function PrivacyCz() {
         </p>
 
         <h2>Vaše práva</h2>
+        <p>Máte právo:</p>
         <ul>
           <li>požadovat přístup ke svým údajům, jejich opravu nebo výmaz,</li>
           <li>omezit zpracování nebo vznést námitku, zejména při zpracování na základě oprávněného zájmu,</li>

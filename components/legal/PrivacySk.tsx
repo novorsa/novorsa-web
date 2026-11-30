@@ -101,6 +101,7 @@ export function PrivacySk() {
         </p>
 
         <h2>Vaše práva</h2>
+        <p>Máte právo:</p>
         <ul>
           <li>požadovať prístup k svojim údajom, ich opravu alebo vymazanie,</li>
           <li>obmedziť spracúvanie alebo namietať proti nemu, najmä pri spracúvaní na základe oprávneného záujmu,</li>

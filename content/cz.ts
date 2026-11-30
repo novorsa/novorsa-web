@@ -211,7 +211,7 @@ export const cz: Dict = {
   solutions: {
     eyebrow: "Řešení",
     title: "Řešení podle oddělení",
-    lead: "Automatizace není projekt IT. Je to odpověď na konkrétní problém konkrétního oddělení.",
+    lead: "Každé oddělení ztrácí čas jinde. Vyberte si to své a podívejte se, co se dá automatizovat.",
     tabsAria: "Oddělení",
     items: [
       {
@@ -280,7 +280,7 @@ export const cz: Dict = {
   appsPage: {
     eyebrow: "Aplikace na míru",
     title: "Aplikace pro vaše procesy",
-    lead: "Když hotové nástroje nestačí, navrhneme a vyvineme aplikaci přesně pro váš proces. Napojenou na systémy, které už používáte, s AI tam, kde dává smysl.",
+    lead: "Když hotové nástroje nestačí, navrhneme a vyvineme aplikaci přesně pro váš proces. Propojíme ji se systémy, které už používáte. AI zapojíme tam, kde vám usnadní práci.",
     ctaTitle: "Projděme si, jakou aplikaci potřebujete.",
     areasEyebrow: "Možnosti",
     areasTitle: "Co pro vás umíme vytvořit",
@@ -319,7 +319,7 @@ export const cz: Dict = {
     lead: "Začínáme malým, měřitelným krokem. Dál pokračujeme jen tehdy, když první krok přinesl výsledek.",
     srTitle: "Postup v šesti krocích",
     steps: [
-      { title: "Úvodní rozhovor", text: "30 minut o vaší firmě a o tom, kde to nejvíc bolí. Zdarma.", out: "První odhad potenciálu" },
+      { title: "Úvodní rozhovor", text: "Během 30 minut probereme, která práce vašemu týmu zabírá nejvíc času. Úvodní rozhovor je zdarma.", out: "První odhad potenciálu" },
       { title: "Audit a vyčíslení", text: "Zmapujeme procesy a ke každé příležitosti vyčíslíme čas, náklady a náročnost.", out: "Mapa příležitostí a plán" },
       { title: "Návrh řešení", text: "Navrhneme postup, systémy a místa, kde rozhoduje člověk.", out: "Architektura a rozpočet" },
       { title: "Pilot", text: "Jeden proces s nejvyšší návratností spustíme v ostrém provozu.", out: "Měřitelný výsledek" },
@@ -559,7 +559,7 @@ export const cz: Dict = {
     title: "Co vás zajímá?",
     items: [
       { to: "process", label: "Jak pracujeme", title: "Od rozhovoru k řešení v 6 krocích", text: "Po úvodním rozhovoru navrhneme rozsah auditu. Z něj vybereme první pilot." },
-      { to: "calculator", label: "Kalkulačka", title: "Kolik času vám zabírá ruční práce?", text: "Vyčíslete jeden proces za minutu a uvidíte, jakou kapacitu můžete uvolnit." },
+      { to: "calculator", label: "Kalkulačka", title: "Kolik času vám zabírá ruční práce?", text: "Za minutu si spočítáte, kolik času může automatizace jednoho procesu vašemu týmu ušetřit." },
       { to: "about", label: "O nás", title: "Nejdřív byznys, pak technologie", text: "Kdo za Novorsou stojí a kdy pro vás naopak nejsme vhodní." },
     ],
   },
@@ -590,7 +590,7 @@ export const cz: Dict = {
       projectsTitle: "Jeho úspěšné implementace",
       projects: [
         "Migrace náborového systému (ATS)",
-        "Implementace ERP systému",
+        "Zavedení systému ERP",
         "Automatizace obchodních procesů",
         "Zavedení finančního reportingu",
       ],
@@ -609,7 +609,7 @@ export const cz: Dict = {
       partners: {
         title: "S kým spolupracujeme",
         text: "Na projektech spolupracujeme s ověřenými partnery. Tým sestavíme podle toho, co projekt potřebuje.",
-        items: ["Vývoj softwaru a aplikací", "Programování integrací", "Serverová a cloudová nastavení", "Design"],
+        items: ["Vývoj softwaru a aplikací", "Programování integrací", "Nastavení serverů a cloudových služeb", "Design"],
       },
     },
     notFit: {
@@ -772,8 +772,8 @@ export const cz: Dict = {
     moreText: "Jak zpracováváme osobní údaje, najdete v části",
     questions: "Dotazy:",
     rows: {
-      consent: { name: "novorsa_consent", purpose: "Uloží vaši volbu v cookie liště.", duration: "6 měsíců" },
-      bot: { name: "Ochrana před roboty", purpose: "Při odeslání formuláře ověří, že ho neodesílá robot. Může v prohlížeči uložit technický údaj.", duration: "relace" },
+      consent: { name: "novorsa_consent", purpose: "Zapamatuje si vaši volbu v nastavení cookies.", duration: "6 měsíců" },
+      bot: { name: "Ochrana před roboty", purpose: "Při odeslání formuláře ověří, že ho neodesílá robot. Může v prohlížeči uložit technický údaj.", duration: "po dobu návštěvy" },
       ga: { purpose: "Rozliší návštěvníky pro měření návštěvnosti.", duration: "2 roky" },
       gaSession: { purpose: "Uchovává stav aktuální návštěvy.", duration: "2 roky" },
       gads: { purpose: "Měření konverzí z reklam Google Ads.", duration: "3 měsíce" },

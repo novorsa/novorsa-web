@@ -45,9 +45,10 @@ export function path(lang: Lang, key: RouteKey, hash?: string): string {
 export function parsePublicPath(pathname: string): { lang: Lang; key: RouteKey | null } {
   const parts = pathname.split("/").filter(Boolean);
   let lang: Lang = defaultLang;
-  if (parts[0] === "cz" || parts[0] === "en") lang = parts.shift() as Lang;
+  // Verejná adresa (/kontakt, /cz/kontakt) aj interná po prepise v proxy (/sk/kontakt, /cz/riesenia).
+  if (isLang(parts[0])) lang = parts.shift() as Lang;
   const slug = parts[0] ?? "";
-  const key = routeKeys.find((k) => routes[k][lang] === slug) ?? null;
+  const key = routeKeys.find((k) => routes[k][lang] === slug) ?? routeKeys.find((k) => routes[k].sk === slug) ?? null;
   return { lang, key };
 }
 
