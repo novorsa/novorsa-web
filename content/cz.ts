@@ -411,6 +411,20 @@ export const cz: Dict = {
         title: "AI radar top obchodních příležitostí",
         company: "Firma v oblasti služeb, 70 zaměstnanců",
         meta: [{ label: "Implementace", value: "2 týdny" }],
+        implementation: {
+          title: "Jak proběhly 2 týdny implementace",
+          steps: [
+            { strong: "Návrh radaru:", text: "schéma celého řešení, tedy vstupy, agenti, schvalovací proces a výstup" },
+            { strong: "Instrukce pro agenty:", text: "zdroje, postup zpracování, analýza finančního zdraví a metodika vyhodnocování" },
+            { strong: "Formát výstupů:", text: "návrh výstupů jednotlivých agentů a místa pro jejich ukládání" },
+            { strong: "Testování s klientem:", text: "zkušební běhy, doladění instrukcí, oprava chybných postupů a vyladění kritérií" },
+            { strong: "Schvalovací proces", text: "v prostředí Microsoft 365" },
+            { strong: "Finální výstup:", text: "struktura, obsah a přidaná hodnota pro klienta" },
+            { strong: "Zpětná vazba obchodníků:", text: "vyhodnocení výstupů a zapracování změn" },
+            { strong: "Napojení na CRM:", text: "zápis leadů spolu s podklady, přiřazení obchodníkům a notifikace" },
+            { strong: "Finální test a spuštění", text: "do ostrého provozu" },
+          ],
+        },
         goal: "Najít top příležitosti pro jednu specifickou službu. Ne co nejvíc leadů, ale ty nejperspektivnější: kvalita místo kvantity.",
         steps: [
           "Vyhledávání firem podle signálů skutečné potřeby",

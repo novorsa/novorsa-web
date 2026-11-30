@@ -411,6 +411,20 @@ export const en: Dict = {
         title: "AI radar for top sales opportunities",
         company: "Services company, 70 employees",
         meta: [{ label: "Implementation", value: "2 weeks" }],
+        implementation: {
+          title: "How the 2-week implementation went",
+          steps: [
+            { strong: "Radar design:", text: "a blueprint of the whole solution: inputs, agents, approval process and output" },
+            { strong: "Agent instructions:", text: "sources, processing steps, financial health analysis and scoring methodology" },
+            { strong: "Output format:", text: "designing each agent’s output and where it is stored" },
+            { strong: "Testing with the client:", text: "trial runs, refining instructions, fixing incorrect steps and tuning the criteria" },
+            { strong: "Approval process", text: "set up in Microsoft 365" },
+            { strong: "Final output:", text: "structure, content and added value for the client" },
+            { strong: "Sales team feedback:", text: "reviewing the outputs and incorporating changes" },
+            { strong: "CRM connection:", text: "recording leads with supporting materials, assigning them to salespeople and notifications" },
+            { strong: "Final test and go-live", text: "in live operation" },
+          ],
+        },
         goal: "Find the top opportunities for one specific service. Not as many leads as possible, but the most promising ones: quality over quantity.",
         steps: [
           "Searching for companies based on signals of real need",

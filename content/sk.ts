@@ -415,6 +415,20 @@ export const sk = {
         title: "AI radar top obchodných príležitostí",
         company: "Firma v oblasti služieb, 70 zamestnancov",
         meta: [{ label: "Implementácia", value: "2 týždne" }],
+        implementation: {
+          title: "Ako prebehli 2 týždne implementácie",
+          steps: [
+            { strong: "Návrh radaru:", text: "schéma celého riešenia, teda vstupy, agenti, schvaľovací proces a výstup" },
+            { strong: "Inštrukcie pre agentov:", text: "zdroje, postup spracovania, analýza finančného zdravia a metodika vyhodnocovania" },
+            { strong: "Formát výstupov:", text: "návrh výstupov jednotlivých agentov a miesta na ich ukladanie" },
+            { strong: "Testovanie s klientom:", text: "skúšobné behy, doladenie inštrukcií, oprava chybných postupov a vyladenie kritérií" },
+            { strong: "Schvaľovací proces", text: "v prostredí Microsoft 365" },
+            { strong: "Finálny výstup:", text: "štruktúra, obsah a pridaná hodnota pre klienta" },
+            { strong: "Spätná väzba obchodníkov:", text: "vyhodnotenie výstupov a zapracovanie zmien" },
+            { strong: "Napojenie na CRM:", text: "zápis leadov spolu s podkladmi, priradenie obchodníkom a notifikácie" },
+            { strong: "Finálny test a spustenie", text: "do ostrej prevádzky" },
+          ],
+        },
         goal: "Nájsť top príležitosti pre jednu špecifickú službu. Nie čo najviac leadov, ale tie najperspektívnejšie: kvalita namiesto kvantity.",
         steps: [
           "Vyhľadávanie firiem podľa signálov skutočnej potreby",
