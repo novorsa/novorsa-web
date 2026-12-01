@@ -10,7 +10,7 @@ export function PrivacyEn() {
     <div className="container">
       <article className="prose">
         <h1>Privacy policy</h1>
-        <p>Effective from [publication date]. Here you can find out which personal data we process, why, and what rights you have.</p>
+        <p>Effective from 1 December 2026. Here you can find out which personal data we process, why, and what rights you have.</p>
 
         <h2>Controller</h2>
         <p>

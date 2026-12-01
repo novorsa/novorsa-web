@@ -10,7 +10,7 @@ export function PrivacyCz() {
     <div className="container">
       <article className="prose">
         <h1>Ochrana osobních údajů</h1>
-        <p>Platné od [datum zveřejnění]. Zde najdete, jaké osobní údaje zpracováváme, proč a jaká máte práva.</p>
+        <p>Platné od 1. 12. 2026. Zde najdete, jaké osobní údaje zpracováváme, proč a jaká máte práva.</p>
 
         <h2>Správce</h2>
         <p>

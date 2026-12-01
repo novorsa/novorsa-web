@@ -10,7 +10,7 @@ export function PrivacySk() {
     <div className="container">
       <article className="prose">
         <h1>Ochrana osobných údajov</h1>
-        <p>Platné od [dátum zverejnenia]. Tu nájdete, aké osobné údaje spracúvame, prečo a aké máte práva.</p>
+        <p>Platné od 1. 12. 2026. Tu nájdete, aké osobné údaje spracúvame, prečo a aké máte práva.</p>
 
         <h2>Prevádzkovateľ</h2>
         <p>
