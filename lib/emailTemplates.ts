@@ -5,7 +5,7 @@ import { salutationFor } from "@/lib/salutation";
 
 // Potvrdzujúci e-mail pre odosielateľa formulára (HTML a textová verzia).
 
-/** Web v pätičke e-mailu podľa jazyka. Odkaz vedie na funkčnú adresu, kým domény .cz a .com nepresmerujeme. */
+/** Web v pätičke e-mailu podľa jazyka. Domény .cz a .com presmerúva vercel.json na novorsa.sk/cz a /en. */
 const website: Record<Lang, { label: string; href: string }> = {
   sk: { label: "novorsa.sk", href: "https://novorsa.sk" },
   cz: { label: "novorsa.cz", href: "https://novorsa.cz" },
