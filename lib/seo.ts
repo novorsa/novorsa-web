@@ -28,6 +28,7 @@ export function pageMetadata(lang: Lang, key: RouteKey): Metadata {
   const title = m.title;
   const description = m.description || t.site.description;
   const url = path(lang, key);
+  const ogImage = lang === "sk" ? "/og.png" : `/og-${lang}.png`;
   const fullTitle = key === "home" ? `${title} | ${site.name}` : `${title} | ${site.name}`;
   return {
     title: key === "home" ? { absolute: fullTitle } : title,
@@ -41,8 +42,8 @@ export function pageMetadata(lang: Lang, key: RouteKey): Metadata {
       url,
       title: fullTitle,
       description,
-      images: [{ url: "/og.png", width: 1200, height: 630, alt: t.site.ogAlt }],
+      images: [{ url: ogImage, width: 1200, height: 630, alt: t.site.ogAlt }],
     },
-    twitter: { card: "summary_large_image", title: fullTitle, description, images: ["/og.png"] },
+    twitter: { card: "summary_large_image", title: fullTitle, description, images: [ogImage] },
   };
 }

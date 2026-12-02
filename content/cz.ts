@@ -27,7 +27,7 @@ export const cz: Dict = {
       description: "Vyčíslete, kolik hodin ročně vám zabere jeden opakovaný proces a jakou kapacitu může automatizace uvolnit.",
     },
     about: {
-      title: "O nás",
+      title: "O nás – automatizace procesů a AI",
       description: "Novorsa spojuje praxi v ekonomickém a HR poradenství s automatizací procesů a AI.",
     },
     apps: {
@@ -38,7 +38,7 @@ export const cz: Dict = {
       title: "Automatický reporting z náboru – případová studie",
       description: "Jak firma v oblasti služeb s 200 zaměstnanci získala týdenní přehled o náboru z ATS v SharePointu a Microsoft Teams bez ručního skládání reportů.",
     },
-    contact: { title: "Kontakt", description: "Domluvte si úvodní konzultaci zdarma. Ozveme se do dvou pracovních dnů." },
+    contact: { title: "Kontakt – konzultace zdarma", description: "Domluvte si úvodní konzultaci zdarma. Ozveme se do dvou pracovních dnů." },
     privacy: { title: "Ochrana osobních údajů", description: "Jak Novorsa zpracovává osobní údaje z kontaktního formuláře a webu." },
     cookies: { title: "Cookies", description: "Jaké cookies používá web Novorsa a jak můžete změnit svůj souhlas." },
   },

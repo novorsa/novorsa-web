@@ -27,7 +27,7 @@ export const en: Dict = {
       description: "Calculate how many hours a year one repetitive process takes and how much capacity automation could free up.",
     },
     about: {
-      title: "About us",
+      title: "About us – process automation and AI",
       description: "Novorsa combines experience in business and HR consulting with process automation and AI.",
     },
     apps: {
@@ -38,7 +38,7 @@ export const en: Dict = {
       title: "Automated recruitment reporting – case study",
       description: "How a services company with 200 employees got a weekly recruitment overview from its ATS in SharePoint and Microsoft Teams without assembling reports by hand.",
     },
-    contact: { title: "Contact", description: "Book a free initial consultation. We will get back to you within two business days." },
+    contact: { title: "Contact – free consultation", description: "Book a free initial consultation. We will get back to you within two business days." },
     privacy: { title: "Privacy policy", description: "How Novorsa processes personal data from the contact form and the website." },
     cookies: { title: "Cookies", description: "Which cookies the Novorsa website uses and how you can change your consent." },
   },
