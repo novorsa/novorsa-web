@@ -10,10 +10,11 @@ export async function generateMetadata(props: LangParams): Promise<Metadata> {
 
 export default async function AboutPage(props: LangParams) {
   const lang = await langFrom(props);
-  const { why, meta } = getDict(lang);
+  const { why, nav } = getDict(lang);
+  const eyebrow = nav.find((n) => n.to === "about")?.label ?? "";
   return (
     <>
-      <PageHero eyebrow={meta.about.title} title={why.title} lead={why.lead} />
+      <PageHero eyebrow={eyebrow} title={why.title} lead={why.lead} />
       <Why lang={lang} head={false} />
       <CtaBand lang={lang} />
     </>
