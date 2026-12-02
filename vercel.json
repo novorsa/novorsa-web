@@ -30,7 +30,7 @@
       "has": [
         {
           "type": "host",
-          "value": "(www\\.)?novorsa\\.com"
+          "value": "(www\\.)?novorsa\\.(com|eu)"
         }
       ],
       "destination": "https://novorsa.sk/en",
@@ -41,7 +41,7 @@
       "has": [
         {
           "type": "host",
-          "value": "(www\\.)?novorsa\\.com"
+          "value": "(www\\.)?novorsa\\.(com|eu)"
         }
       ],
       "destination": "https://novorsa.sk/en/:path+",
