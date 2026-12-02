@@ -5,7 +5,7 @@ export const site = {
   url: process.env.NEXT_PUBLIC_SITE_URL ?? "https://novorsa.sk",
   email: "info@novorsa.sk",
   phone: "+421 903 526 823",
-  linkedin: "", // doplniť URL firemného profilu
+  linkedin: "https://www.linkedin.com/company/novorsa/",
   company: {
     name: "JP Business Solutions s. r. o.",
     ico: "55530435",
