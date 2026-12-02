@@ -1651,3 +1651,29 @@ h4 {
   .apps-link { flex-wrap: wrap; padding: 22px 22px; }
   .apps-link > span:first-child { min-width: 0; flex: 1 1 100%; }
 }
+
+/* Päta: ikony sociálnych sietí v jednom riadku pod kontaktmi */
+.social {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-top: 16px;
+}
+
+.footer a.social__link {
+  display: inline-grid;
+  place-items: center;
+  width: 38px;
+  height: 38px;
+  border-radius: 50%;
+  border: 1px solid rgb(247 246 242 / 0.18);
+  color: var(--on-dark);
+  transition: border-color 0.15s, color 0.15s, background 0.15s;
+}
+
+.footer a.social__link:hover {
+  border-color: var(--accent-on-dark);
+  color: var(--accent-on-dark);
+  background: rgb(111 208 199 / 0.08);
+  text-decoration: none;
+}

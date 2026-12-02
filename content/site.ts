@@ -6,6 +6,7 @@ export const site = {
   email: "info@novorsa.sk",
   phone: "+421 903 526 823",
   linkedin: "https://www.linkedin.com/company/novorsa/",
+  facebook: "", // doplniť URL Facebook stránky – ikona sa zobrazí automaticky
   company: {
     name: "JP Business Solutions s. r. o.",
     ico: "55530435",

@@ -3,6 +3,7 @@ import { getDict } from "@/content";
 import { path, type Lang } from "@/lib/i18n";
 import { Logo } from "./Logo";
 import { CookieSettingsButton } from "../consent/ConsentManager";
+import { SocialLinks } from "./SocialLinks";
 
 export function Footer({ lang }: { lang: Lang }) {
   const t = getDict(lang);
@@ -36,9 +37,6 @@ export function Footer({ lang }: { lang: Lang }) {
                   <a href={path(lang, l.to, l.hash)}>{l.label}</a>
                 </li>
               ))}
-              {site.linkedin && (
-                <li><a href={site.linkedin} rel="noopener noreferrer" target="_blank">LinkedIn</a></li>
-              )}
             </ul>
           </div>
           <div>
@@ -52,6 +50,7 @@ export function Footer({ lang }: { lang: Lang }) {
                 </>
               )}
             </address>
+            <SocialLinks lang={lang} />
           </div>
         </div>
         <div className="footer__bottom">

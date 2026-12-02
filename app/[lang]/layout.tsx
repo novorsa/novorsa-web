@@ -64,7 +64,7 @@ export default async function RootLayout({ children, params }: { children: React
       addressCountry: "SK",
     },
     areaServed: ["SK", "CZ"],
-    ...(site.linkedin ? { sameAs: [site.linkedin] } : {}),
+    ...(site.linkedin || site.facebook ? { sameAs: [site.linkedin, site.facebook].filter(Boolean) } : {}),
   };
 
   return (
