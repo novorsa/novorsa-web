@@ -8,8 +8,8 @@ import { salutationFor } from "@/lib/salutation";
 /** Web v pätičke e-mailu podľa jazyka. Odkaz vedie na funkčnú adresu, kým domény .cz a .com nepresmerujeme. */
 const website: Record<Lang, { label: string; href: string }> = {
   sk: { label: "novorsa.sk", href: "https://novorsa.sk" },
-  cz: { label: "novorsa.cz", href: "https://novorsa.sk/cz" },
-  en: { label: "novorsa.com", href: "https://novorsa.sk/en" },
+  cz: { label: "novorsa.cz", href: "https://novorsa.cz" },
+  en: { label: "novorsa.com", href: "https://novorsa.com" },
 };
 
 function escape(s: string) {

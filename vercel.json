@@ -1,5 +1,51 @@
 {
   "$schema": "https://openapi.vercel.sh/vercel.json",
   "installCommand": "npm ci",
-  "ignoreCommand": "if git diff HEAD^ HEAD --name-only | grep -qx package.json && ! git diff HEAD^ HEAD --name-only | grep -qx package-lock.json; then echo 'Zmena balíkov bez lockfile: čakám na automatický lockfile.'; exit 0; else exit 1; fi"
+  "ignoreCommand": "if git diff HEAD^ HEAD --name-only | grep -qx package.json && ! git diff HEAD^ HEAD --name-only | grep -qx package-lock.json; then echo 'Zmena balíkov bez lockfile: čakám na automatický lockfile.'; exit 0; else exit 1; fi",
+  "redirects": [
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "host",
+          "value": "(www\\.)?novorsa\\.cz"
+        }
+      ],
+      "destination": "https://novorsa.sk/cz",
+      "permanent": true
+    },
+    {
+      "source": "/:path+",
+      "has": [
+        {
+          "type": "host",
+          "value": "(www\\.)?novorsa\\.cz"
+        }
+      ],
+      "destination": "https://novorsa.sk/cz/:path+",
+      "permanent": true
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "host",
+          "value": "(www\\.)?novorsa\\.com"
+        }
+      ],
+      "destination": "https://novorsa.sk/en",
+      "permanent": true
+    },
+    {
+      "source": "/:path+",
+      "has": [
+        {
+          "type": "host",
+          "value": "(www\\.)?novorsa\\.com"
+        }
+      ],
+      "destination": "https://novorsa.sk/en/:path+",
+      "permanent": true
+    }
+  ]
 }
