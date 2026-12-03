@@ -452,7 +452,7 @@ export const sk = {
         company: "Personálna agentúra, 60 zamestnancov",
         meta: [{ label: "Implementácia", value: "1 týždeň" }],
         implementation: {
-          title: "Ako prebehol 1 týždeň implementácie",
+          title: "Ako prebiehala týždňová implementácia",
           steps: [
             { strong: "Centrálna evidencia v cloude:", text: "jeden zdroj údajov a jasný postup ich aktualizácie" },
             { strong: "Mapovanie údajov:", text: "prepojenia, pravidlá a postupy zapracované do inštrukcií modelu" },
@@ -474,7 +474,7 @@ export const sk = {
         ],
         result: {
           headline: "Prehľad bez prehľadávania",
-          text: "Tím má automatizovaný prehľad o zamestnancoch, systém notifikácií a pravidelných reportov a pripravené podklady a dokumenty pre povinnosti podľa legislatívy aj pre klientov. Čas venuje klientom a zamestnancom, nie prehľadávaniu tabuliek.",
+          text: "Tím má na jednom mieste aktuálny prehľad o zamestnancoch, systém notifikácií a pravidelných reportov a pripravené podklady a dokumenty pre povinnosti podľa legislatívy aj pre klientov. Čas venuje klientom a zamestnancom, nie prehľadávaniu tabuliek.",
         },
         stack: ["ChatGPT", "Microsoft 365"],
       },
@@ -485,7 +485,7 @@ export const sk = {
         company: "Firma v oblasti služieb, 200 zamestnancov",
         meta: [{ label: "Implementácia", value: "1 týždeň" }],
         implementation: {
-          title: "Ako prebehol 1 týždeň implementácie",
+          title: "Ako prebiehala týždňová implementácia",
           steps: [
             { strong: "Prepojenie s ATS:", text: "napojenie AI cez API podľa dohodnutých oprávnení" },
             { strong: "Analýza dát:", text: "výber ukazovateľov a informácií pre reporting" },

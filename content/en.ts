@@ -239,14 +239,14 @@ export const en: Dict = {
         id: "prevadzka",
         label: "Operations",
         title: "Process management with visibility at every step",
-        text: "Routine tasks run automatically. Information is gathered in one place and reaches the right people on time. You keep orders and projects under control from brief to handover.",
-        examples: ["Automation of routine tasks", "Collecting and handing over information between teams", "Project management for orders", "Overview of task and deadline status"],
+        text: "Routine tasks run automatically. Information is collected in one place and reaches the right people on time. You keep orders and projects under control from brief to handover.",
+        examples: ["Automation of routine tasks", "Collecting and handing over information between teams", "Managing client projects from brief to handover", "Overview of task and deadline status"],
       },
       {
         id: "nakup",
         label: "Procurement",
         title: "Procurement with full visibility from request to order",
-        text: "Quote requests go out automatically and offers are compared in one place. Orders go through approval without anyone having to chase approvers.",
+        text: "The system sends requests for quotes and brings supplier quotes together for comparison. Purchase orders then go to the right person for approval without anyone having to chase a response.",
         examples: ["Sending requests for quotes to suppliers", "Comparing supplier quotes", "Order approvals", "Overview of suppliers and contracts"],
       },
       {
@@ -295,7 +295,7 @@ export const en: Dict = {
     processTitle: "How an application is built",
     processLead: "We develop in stages. You see results along the way, not just at the end.",
     steps: [
-      { title: "Initial conversation", text: "We discuss what the application should solve and for whom. Free of charge.", out: "First estimate of scope" },
+      { title: "Initial conversation", text: "In a free initial call, we discuss the problem the app should solve and who will use it.", out: "First estimate of scope" },
       { title: "Analysis and design", text: "We map the process and design the screens and connections to your systems.", out: "Design and fixed price" },
       { title: "Development in stages", text: "We build the application step by step and regularly show you finished parts.", out: "Regular previews" },
       { title: "Testing with your people", text: "The application is tried out by the people who will use it.", out: "Validated application" },
@@ -324,7 +324,7 @@ export const en: Dict = {
       { title: "Solution design", text: "We design the workflow, the systems and the points where a human decides.", out: "Architecture and budget" },
       { title: "Pilot", text: "We pilot the process with the highest expected return in your day-to-day operations.", out: "Measurable result" },
       { title: "Rollout", text: "We extend the solution, train your people and hand over the documentation.", out: "The solution is yours" },
-      { title: "Monitoring and improvement", text: "We monitor operation, handle exceptions and look for further savings.", out: "Regular report" },
+      { title: "Monitoring and improvement", text: "We monitor how the process runs, handle exceptions and look for further opportunities to save time.", out: "Regular report" },
     ],
     audit: {
       badge: "Step 2 · Audit",
@@ -332,7 +332,7 @@ export const en: Dict = {
       text: "We charge a fixed fee for the audit. We agree the scope and fee with you before we start.",
       items: [
         { strong: "List of processes", text: "ranked by benefit for your company" },
-        { strong: "Estimated costs and freed-up capacity", text: "for each opportunity" },
+        { strong: "Estimated costs", text: "and the time each opportunity could free up" },
         { strong: "Proposal for the first pilot", text: "with scope, timeline and price" },
       ],
     },
@@ -423,7 +423,7 @@ export const en: Dict = {
             { strong: "Approval process", text: "set up in Microsoft 365" },
             { strong: "Final output:", text: "structure, content and added value for the client" },
             { strong: "Sales team feedback:", text: "reviewing the outputs and incorporating changes" },
-            { strong: "CRM connection:", text: "recording leads with supporting materials, assigning them to salespeople and notifications" },
+            { strong: "CRM connection:", text: "recording leads and supporting information in the CRM, assigning each lead to a salesperson and sending a notification" },
             { strong: "Final testing:", text: "we’re now finalising the project" },
           ],
         },
@@ -470,7 +470,7 @@ export const en: Dict = {
         ],
         result: {
           headline: "Overview without searching",
-          text: "The team has an automated overview of employees, a system of notifications and regular reports, and ready-made materials and documents for legal obligations and for clients. They spend their time with clients and employees, not searching spreadsheets.",
+          text: "The team has an up-to-date overview of employees in one place, a system of notifications and regular reports, and ready-made materials and documents for legal obligations and for clients. They spend their time with clients and employees, not searching spreadsheets.",
         },
         stack: ["ChatGPT", "Microsoft 365"],
       },
@@ -483,7 +483,7 @@ export const en: Dict = {
         implementation: {
           title: "How the 1-week implementation went",
           steps: [
-            { strong: "ATS connection:", text: "connecting AI via API according to the agreed permissions" },
+            { strong: "ATS connection:", text: "connecting the AI tool to the applicant tracking system through its API, using the agreed access permissions" },
             { strong: "Data analysis:", text: "selecting indicators and information for reporting" },
             { strong: "Data verification:", text: "testing and comparing with the data in the ATS, checking correct interpretation" },
             { strong: "Report format:", text: "content, order, design and how the indicators are displayed" },
@@ -754,9 +754,9 @@ export const en: Dict = {
   cookiesPage: {
     title: "Cookies",
     intro: "Cookies are small files that a website stores in your browser. We always use necessary cookies",
-    introBoth: "; analytics and marketing cookies only with your consent.",
-    introAnalytics: "; analytics cookies only with your consent.",
-    introMarketing: "; marketing cookies only with your consent.",
+    introBoth: ". We use analytics and marketing cookies only with your consent.",
+    introAnalytics: ". We use analytics cookies only with your consent.",
+    introMarketing: ". We use marketing cookies only with your consent.",
     change: "You can change your consent at any time:",
     cols: { name: "Name", provider: "Provider", purpose: "Purpose", duration: "Expiry" },
     necessaryTitle: "Necessary",

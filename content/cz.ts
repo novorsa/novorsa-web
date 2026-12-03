@@ -448,7 +448,7 @@ export const cz: Dict = {
         company: "Personální agentura, 60 zaměstnanců",
         meta: [{ label: "Implementace", value: "1 týden" }],
         implementation: {
-          title: "Jak proběhl 1 týden implementace",
+          title: "Jak probíhala týdenní implementace",
           steps: [
             { strong: "Centrální evidence v cloudu:", text: "jeden zdroj dat a jasný postup jejich aktualizace" },
             { strong: "Mapování údajů:", text: "propojení, pravidla a postupy zapracované do instrukcí modelu" },
@@ -470,7 +470,7 @@ export const cz: Dict = {
         ],
         result: {
           headline: "Přehled bez prohledávání",
-          text: "Tým má automatizovaný přehled o zaměstnancích, systém notifikací a pravidelných reportů a připravené podklady a dokumenty pro povinnosti podle legislativy i pro klienty. Čas věnuje klientům a zaměstnancům, ne prohledávání tabulek.",
+          text: "Tým má na jednom místě aktuální přehled o zaměstnancích, systém notifikací a pravidelných reportů a připravené podklady a dokumenty pro povinnosti podle legislativy i pro klienty. Čas věnuje klientům a zaměstnancům, ne prohledávání tabulek.",
         },
         stack: ["ChatGPT", "Microsoft 365"],
       },
@@ -481,7 +481,7 @@ export const cz: Dict = {
         company: "Firma v oblasti služeb, 200 zaměstnanců",
         meta: [{ label: "Implementace", value: "1 týden" }],
         implementation: {
-          title: "Jak proběhl 1 týden implementace",
+          title: "Jak probíhala týdenní implementace",
           steps: [
             { strong: "Propojení s ATS:", text: "napojení AI přes API podle dohodnutých oprávnění" },
             { strong: "Analýza dat:", text: "výběr ukazatelů a informací pro reporting" },
