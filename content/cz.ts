@@ -329,10 +329,10 @@ export const cz: Dict = {
     audit: {
       badge: "Krok 2 · Audit",
       title: "Co získáte z auditu",
-      text: "Audit je placený. Pevnou cenu si domluvíme předem podle rozsahu, bez překvapení na faktuře.",
+      text: "Audit je placený za pevnou cenu. Rozsah i cenu s vámi domluvíme ještě před zahájením.",
       items: [
         { strong: "Seznam procesů", text: "seřazený podle přínosu pro vaši firmu" },
-        { strong: "Odhad nákladů", text: "a uvolněné kapacity u každé příležitosti" },
+        { strong: "Odhad nákladů a uvolněné kapacity", text: "u každé příležitosti" },
         { strong: "Návrh prvního pilotu", text: "s rozsahem, termínem a cenou" },
       ],
     },
@@ -410,9 +410,9 @@ export const cz: Dict = {
       },
       {
         area: "Obchod",
-        title: "AI radar top obchodních příležitostí",
+        title: "AI radar obchodních příležitostí",
         company: "Firma v oblasti služeb, 70 zaměstnanců",
-        meta: [{ label: "Implementace", value: "2 týdny" }],
+        meta: [{ label: "Implementace", value: "2 týdny" }, { label: "Stav", value: "projekt dokončujeme" }],
         implementation: {
           title: "Jak proběhly 2 týdny implementace",
           steps: [
@@ -424,7 +424,7 @@ export const cz: Dict = {
             { strong: "Finální výstup:", text: "struktura, obsah a přidaná hodnota pro klienta" },
             { strong: "Zpětná vazba obchodníků:", text: "vyhodnocení výstupů a zapracování změn" },
             { strong: "Napojení na CRM:", text: "zápis leadů spolu s podklady, přiřazení obchodníkům a notifikace" },
-            { strong: "Finální test a spuštění", text: "do ostrého provozu" },
+            { strong: "Finální testování:", text: "projekt aktuálně dokončujeme" },
           ],
         },
         goal: "Najít top příležitosti pro jednu specifickou službu. Ne co nejvíc leadů, ale ty nejperspektivnější: kvalita místo kvantity.",
@@ -450,7 +450,7 @@ export const cz: Dict = {
         implementation: {
           title: "Jak proběhl 1 týden implementace",
           steps: [
-            { strong: "Centrální evidence v cloudu:", text: "jeden zdroj údajů a nastavený proces její aktualizace" },
+            { strong: "Centrální evidence v cloudu:", text: "jeden zdroj dat a jasný postup jejich aktualizace" },
             { strong: "Mapování údajů:", text: "propojení, pravidla a postupy zapracované do instrukcí modelu" },
             { strong: "Test a validace:", text: "vzorová zadání a kontrola výstupů" },
             { strong: "Projekt v ChatGPT:", text: "určení členů týmu a zmapování jejich procesů" },

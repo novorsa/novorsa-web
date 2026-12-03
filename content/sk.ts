@@ -333,10 +333,10 @@ export const sk = {
     audit: {
       badge: "Krok 2 · Audit",
       title: "Čo dostanete z auditu",
-      text: "Audit je platený. Pevnú cenu si dohodneme vopred podľa rozsahu, bez prekvapení na faktúre.",
+      text: "Audit je platený za pevnú cenu. Rozsah aj cenu s vami dohodneme ešte pred začiatkom.",
       items: [
         { strong: "Zoznam procesov", text: "zoradený podľa prínosu pre vašu firmu" },
-        { strong: "Odhad nákladov", text: "a uvoľnenej kapacity pri každej príležitosti" },
+        { strong: "Odhad nákladov a uvoľnenej kapacity", text: "pri každej príležitosti" },
         { strong: "Návrh prvého pilotu", text: "s rozsahom, termínom a cenou" },
       ],
     },
@@ -414,9 +414,9 @@ export const sk = {
       },
       {
         area: "Obchod",
-        title: "AI radar top obchodných príležitostí",
+        title: "AI radar obchodných príležitostí",
         company: "Firma v oblasti služieb, 70 zamestnancov",
-        meta: [{ label: "Implementácia", value: "2 týždne" }],
+        meta: [{ label: "Implementácia", value: "2 týždne" }, { label: "Stav", value: "projekt dokončujeme" }],
         implementation: {
           title: "Ako prebehli 2 týždne implementácie",
           steps: [
@@ -428,7 +428,7 @@ export const sk = {
             { strong: "Finálny výstup:", text: "štruktúra, obsah a pridaná hodnota pre klienta" },
             { strong: "Spätná väzba obchodníkov:", text: "vyhodnotenie výstupov a zapracovanie zmien" },
             { strong: "Napojenie na CRM:", text: "zápis leadov spolu s podkladmi, priradenie obchodníkom a notifikácie" },
-            { strong: "Finálny test a spustenie", text: "do ostrej prevádzky" },
+            { strong: "Finálne testovanie:", text: "projekt aktuálne dokončujeme" },
           ],
         },
         goal: "Nájsť top príležitosti pre jednu špecifickú službu. Nie čo najviac leadov, ale tie najperspektívnejšie: kvalita namiesto kvantity.",
@@ -454,7 +454,7 @@ export const sk = {
         implementation: {
           title: "Ako prebehol 1 týždeň implementácie",
           steps: [
-            { strong: "Centrálna evidencia v cloude:", text: "jeden zdroj údajov a nastavený proces jej aktualizácie" },
+            { strong: "Centrálna evidencia v cloude:", text: "jeden zdroj údajov a jasný postup ich aktualizácie" },
             { strong: "Mapovanie údajov:", text: "prepojenia, pravidlá a postupy zapracované do inštrukcií modelu" },
             { strong: "Test a validácia:", text: "vzorové zadania a kontrola výstupov" },
             { strong: "Projekt v ChatGPT:", text: "určenie členov tímu a zmapovanie ich procesov" },
@@ -474,7 +474,7 @@ export const sk = {
         ],
         result: {
           headline: "Prehľad bez prehľadávania",
-          text: "Tím má automatizovaný prehľad nad zamestnancami, systém notifikácií a pravidelných reportov a pripravené podklady a dokumenty pre povinnosti podľa legislatívy aj pre klientov. Čas venuje klientom a zamestnancom, nie prehľadávaniu tabuliek.",
+          text: "Tím má automatizovaný prehľad o zamestnancoch, systém notifikácií a pravidelných reportov a pripravené podklady a dokumenty pre povinnosti podľa legislatívy aj pre klientov. Čas venuje klientom a zamestnancom, nie prehľadávaniu tabuliek.",
         },
         stack: ["ChatGPT", "Microsoft 365"],
       },

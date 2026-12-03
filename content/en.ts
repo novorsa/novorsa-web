@@ -225,28 +225,28 @@ export const en: Dict = {
         id: "hr",
         label: "HR",
         title: "Your HR team works with people, not paperwork",
-        text: "From the first CV to the last day at work: repetitive steps run on their own, decisions stay with people.",
+        text: "From the first CV to an employee’s last day, routine tasks run automatically. Your HR team makes the decisions.",
         examples: ["CV pre-screening by your criteria", "Step-by-step onboarding of new colleagues", "Leave requests and documents", "Answers to common employee questions"],
       },
       {
         id: "financie",
         label: "Finance",
         title: "Automated document processing",
-        text: "Documents are read, matched, sent for approval and recorded in accounting. People only handle exceptions.",
+        text: "The system reads and matches documents, routes them for approval and records them in your accounting system. Your team only handles exceptions.",
         examples: ["Data extraction from invoices", "Expense approvals with full history", "Payment matching", "Monthly management reporting"],
       },
       {
         id: "prevadzka",
         label: "Operations",
         title: "Process management with visibility at every step",
-        text: "Routine tasks run automatically, information is gathered in one place and reaches the right people on time. Orders and projects stay under control from brief to handover.",
+        text: "Routine tasks run automatically. Information is gathered in one place and reaches the right people on time. You keep orders and projects under control from brief to handover.",
         examples: ["Automation of routine tasks", "Collecting and handing over information between teams", "Project management for orders", "Overview of task and deadline status"],
       },
       {
         id: "nakup",
         label: "Procurement",
         title: "Procurement with full visibility from request to order",
-        text: "Requests for quotes go out automatically, offers are compared in one place and orders go through approval without chasing.",
+        text: "Quote requests go out automatically and offers are compared in one place. Orders go through approval without anyone having to chase approvers.",
         examples: ["Sending requests for quotes to suppliers", "Comparing supplier quotes", "Order approvals", "Overview of suppliers and contracts"],
       },
       {
@@ -329,10 +329,10 @@ export const en: Dict = {
     audit: {
       badge: "Step 2 · Audit",
       title: "What you get from the audit",
-      text: "The audit is paid. We agree on a fixed price upfront based on its scope, with no surprises on the invoice.",
+      text: "We charge a fixed fee for the audit. We agree the scope and fee with you before we start.",
       items: [
         { strong: "List of processes", text: "ranked by benefit for your company" },
-        { strong: "Cost estimate", text: "and freed-up capacity for each opportunity" },
+        { strong: "Estimated costs and freed-up capacity", text: "for each opportunity" },
         { strong: "Proposal for the first pilot", text: "with scope, timeline and price" },
       ],
     },
@@ -410,9 +410,9 @@ export const en: Dict = {
       },
       {
         area: "Sales",
-        title: "AI radar for top sales opportunities",
+        title: "AI radar for sales opportunities",
         company: "Services company, 70 employees",
-        meta: [{ label: "Implementation", value: "2 weeks" }],
+        meta: [{ label: "Implementation", value: "2 weeks" }, { label: "Status", value: "we’re now finalising the project" }],
         implementation: {
           title: "How the 2-week implementation went",
           steps: [
@@ -424,7 +424,7 @@ export const en: Dict = {
             { strong: "Final output:", text: "structure, content and added value for the client" },
             { strong: "Sales team feedback:", text: "reviewing the outputs and incorporating changes" },
             { strong: "CRM connection:", text: "recording leads with supporting materials, assigning them to salespeople and notifications" },
-            { strong: "Final testing and launch", text: "" },
+            { strong: "Final testing:", text: "we’re now finalising the project" },
           ],
         },
         goal: "Find the top opportunities for one specific service. Not as many leads as possible, but the most promising ones: quality over quantity.",
@@ -450,7 +450,7 @@ export const en: Dict = {
         implementation: {
           title: "How the 1-week implementation went",
           steps: [
-            { strong: "Central records in the cloud:", text: "a single source of data and a process for keeping it up to date" },
+            { strong: "Central records in the cloud:", text: "a single source of data and a clear process for keeping it up to date" },
             { strong: "Data mapping:", text: "links, rules and procedures built into the model’s instructions" },
             { strong: "Testing and validation:", text: "sample tasks and output checks" },
             { strong: "Project in ChatGPT:", text: "defining team members and mapping their processes" },
@@ -567,7 +567,7 @@ export const en: Dict = {
   cta: {
     title: "Find out what your company could automate",
     text: "The initial consultation takes 30 minutes, is free and comes with no obligation.",
-    button: "Book a consultation",
+    button: "Request a consultation",
   },
 
   why: {
