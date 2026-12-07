@@ -10,7 +10,7 @@
   "dependencies": {
     "@vercel/analytics": "^1.5.0",
     "@vercel/firewall": "^1.2.6",
-    "botid": "^1.4.5",
+    "botid": "^1.5.14",
     "next": "^16.0.0",
     "react": "^19.2.0",
     "react-dom": "^19.2.0"
