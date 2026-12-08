@@ -1,6 +1,6 @@
 "use client";
 
-import { useActionState, useEffect } from "react";
+import { useActionState, useEffect, useRef } from "react";
 import { trackLead } from "@/lib/tracking";
 import { sendContact, type ContactState } from "@/app/actions";
 import type { Dict } from "@/content";
@@ -35,13 +35,26 @@ export function ContactForm({ lang, t, areas, privacyHref, projectsHref, calcula
   const err: NonNullable<ContactState["errors"]> = state.errors ?? {};
   const v: Record<string, string> = state.values ?? {};
 
+  const okRef = useRef<HTMLDivElement>(null);
+
   useEffect(() => {
-    if (state.status === "ok") trackLead();
+    if (state.status !== "ok") return;
+    trackLead();
+    /** Po odoslaní posunieme stránku na začiatok sekcie s formulárom, aby bolo potvrdenie vidieť. */
+    const el = okRef.current;
+    if (!el) return;
+    const section = el.closest("section") ?? el;
+    const header = document.querySelector("header");
+    const offset = header ? header.getBoundingClientRect().height : 0;
+    const top = Math.max(0, section.getBoundingClientRect().top + window.scrollY - offset);
+    const reduce = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+    window.scrollTo({ top, behavior: reduce ? "auto" : "smooth" });
+    el.focus({ preventScroll: true });
   }, [state]);
 
   if (state.status === "ok") {
     return (
-      <div className="form" role="status">
+      <div className="form" role="status" ref={okRef} tabIndex={-1}>
         <p className="form__status form__status--ok">{state.message}</p>
         <p style={{ color: "var(--muted)" }}>
           {t.successMore} <a href={projectsHref}>{t.successProjects}</a> {t.successOr}{" "}

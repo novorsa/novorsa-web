@@ -129,7 +129,7 @@ export async function sendContact(_prev: ContactState, formData: FormData): Prom
   ];
   const html = `<h2>Nový dopyt z webu Novorsa</h2><table cellpadding="6">${rows
     .map(([k, v]) => `<tr><td><strong>${k}</strong></td><td>${escape(v)}</td></tr>`)
-    .join("")}</table><p><strong>Popis:</strong></p><p>${values.message ? escape(values.message).replace(/\n/g, "<br>") : "–"}</p>`;
+    .join("")}<tr><td colspan="2" style="padding-top:16px"><strong>Popis:</strong></td></tr><tr><td colspan="2">${values.message ? escape(values.message).replace(/\n/g, "<br>") : "–"}</td></tr></table>`;
   const text = `${rows.map(([k, v]) => `${k}: ${v}`).join("\n")}\n\nPopis:\n${values.message || "–"}`;
 
   try {

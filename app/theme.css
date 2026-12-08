@@ -1677,3 +1677,6 @@ h4 {
   background: rgb(111 208 199 / 0.08);
   text-decoration: none;
 }
+
+/* Potvrdenie formulára: bez rámčeka po programovom fokuse */
+.form[tabindex="-1"]:focus { outline: none; }
