@@ -780,6 +780,7 @@ export const sk = {
       bot: { name: "Ochrana pred robotmi", purpose: "Pri odoslaní formulára overí, že ho neodosiela robot. Môže v prehliadači uložiť technický údaj.", duration: "relácia" },
       ga: { purpose: "Rozlíši návštevníkov pre meranie návštevnosti.", duration: "2 roky" },
       gaSession: { purpose: "Uchováva stav aktuálnej návštevy.", duration: "2 roky" },
+      source: { purpose: "Podrží zdroj návštevy (napr. LinkedIn), aby sme ho videli pri odoslanom dopyte. Ukladá sa v úložisku prehliadača, nie ako cookie.", duration: "do zatvorenia karty" },
       gads: { purpose: "Meranie konverzií z reklám Google Ads.", duration: "3 mesiace" },
       meta: { purpose: "Meranie a zobrazovanie reklamy na Facebooku a Instagrame.", duration: "3 mesiace" },
       linkedin: { purpose: "Meranie konverzií a zobrazovanie reklamy na LinkedIne.", duration: "až 1 rok" },

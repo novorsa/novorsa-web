@@ -10,7 +10,7 @@ export function PrivacyCz() {
     <div className="container">
       <article className="prose">
         <h1>Ochrana osobních údajů</h1>
-        <p>Platné od 1. 12. 2026. Zde najdete, jaké osobní údaje zpracováváme, proč a jaká máte práva.</p>
+        <p>Platné od 28. 12. 2026. Zde najdete, jaké osobní údaje zpracováváme, proč a jaká máte práva.</p>
 
         <h2>Správce</h2>
         <p>
@@ -22,7 +22,9 @@ export function PrivacyCz() {
         <ul>
           <li>
             <strong>Kontaktní formulář:</strong> jméno, příjmení, společnost, e-mail, oblast a pokud je uvedete, také IČO,
-            telefonní číslo a text zprávy. Účel: odpovědět na váš dotaz a připravit úvodní konzultaci.
+            telefonní číslo a text zprávy. Účel: odpovědět na váš dotaz a připravit úvodní konzultaci. K dotazu se připojí
+            také zdroj návštěvy (například LinkedIn nebo Google), pokud ho dokážeme zjistit, abychom věděli, odkud k nám
+            dotazy přicházejí.
           </li>
           <li>
             <strong>Ochrana formuláře před roboty:</strong> při odeslání formuláře se ověřují technické znaky prohlížeče a
@@ -57,6 +59,10 @@ export function PrivacyCz() {
             (čl. 6 odst. 1 písm. f) GDPR).
           </li>
           <li>
+            Zdroj návštěvy u dotazu: náš oprávněný zájem vědět, co nám přináší dotazy (čl. 6 odst. 1 písm. f) GDPR).
+            Mezi stránkami si ho web pamatuje pouze s vaším souhlasem s analytickými cookies.
+          </li>
+          <li>
             Ochrana před roboty, statistiky bez cookies a technické záznamy: náš oprávněný zájem na bezpečnosti a
             fungování webu (čl. 6 odst. 1 písm. f) GDPR).
           </li>
@@ -89,7 +95,7 @@ export function PrivacyCz() {
         <ul>
           <li>Vercel Inc. (USA) – hosting webu, ochrana formuláře před roboty a statistiky bez cookies,</li>
           <li>Resend, Inc. (USA) – doručení zprávy z formuláře do naší e-mailové schránky,</li>
-          <li>WebSupport s.r.o. (Slovensko) – e-mailová schránka a uchování komunikace,</li>
+          <li>Microsoft Ireland Operations Limited (Irsko) – e-mailová schránka (Microsoft 365) a uchování komunikace,</li>
           {(tracking.gaId || tracking.googleAdsId) && (
             <li>Google Ireland Limited (Irsko) – Google Analytics{tracking.googleAdsId ? " a Google Ads" : ""},</li>
           )}

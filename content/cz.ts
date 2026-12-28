@@ -776,6 +776,7 @@ export const cz: Dict = {
       bot: { name: "Ochrana před roboty", purpose: "Při odeslání formuláře ověří, že ho neodesílá robot. Může v prohlížeči uložit technický údaj.", duration: "po dobu návštěvy" },
       ga: { purpose: "Rozliší návštěvníky pro měření návštěvnosti.", duration: "2 roky" },
       gaSession: { purpose: "Uchovává stav aktuální návštěvy.", duration: "2 roky" },
+      source: { purpose: "Podrží zdroj návštěvy (např. LinkedIn), abychom ho viděli u odeslaného dotazu. Ukládá se v úložišti prohlížeče, ne jako cookie.", duration: "do zavření karty" },
       gads: { purpose: "Měření konverzí z reklam Google Ads.", duration: "3 měsíce" },
       meta: { purpose: "Měření a zobrazování reklamy na Facebooku a Instagramu.", duration: "3 měsíce" },
       linkedin: { purpose: "Měření konverzí a zobrazování reklamy na LinkedInu.", duration: "až 1 rok" },

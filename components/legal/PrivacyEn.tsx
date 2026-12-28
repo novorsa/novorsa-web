@@ -10,7 +10,7 @@ export function PrivacyEn() {
     <div className="container">
       <article className="prose">
         <h1>Privacy policy</h1>
-        <p>Effective from 1 December 2026. Here you can find out which personal data we process, why, and what rights you have.</p>
+        <p>Effective from 28 December 2026. Here you can find out which personal data we process, why, and what rights you have.</p>
 
         <h2>Controller</h2>
         <p>
@@ -23,7 +23,8 @@ export function PrivacyEn() {
           <li>
             <strong>Contact form:</strong> first name, last name, company, email, area of interest and, if you provide
             them, company ID, phone number and message text. Purpose: to reply to your enquiry and prepare an initial
-            consultation.
+            consultation. The source of your visit (for example LinkedIn or Google) is attached to the enquiry if we can
+            determine it, so that we know where our enquiries come from.
           </li>
           <li>
             <strong>Protecting the form against bots:</strong> when the form is submitted, technical characteristics of
@@ -60,6 +61,10 @@ export function PrivacyEn() {
             (Art. 6(1)(f) GDPR).
           </li>
           <li>
+            Source of the visit attached to an enquiry: our legitimate interest in knowing what brings us enquiries
+            (Art. 6(1)(f) GDPR). The website remembers it between pages only with your consent to analytics cookies.
+          </li>
+          <li>
             Bot protection, cookieless statistics and technical logs: our legitimate interest in the security and
             operation of the website (Art. 6(1)(f) GDPR).
           </li>
@@ -92,7 +97,7 @@ export function PrivacyEn() {
         <ul>
           <li>Vercel Inc. (USA) – website hosting, bot protection for the form and cookieless statistics,</li>
           <li>Resend, Inc. (USA) – delivery of form messages to our mailbox,</li>
-          <li>WebSupport s.r.o. (Slovakia) – email mailbox and storage of communication,</li>
+          <li>Microsoft Ireland Operations Limited (Ireland) – email mailbox (Microsoft 365) and storage of communication,</li>
           {(tracking.gaId || tracking.googleAdsId) && (
             <li>Google Ireland Limited (Ireland) – Google Analytics{tracking.googleAdsId ? " and Google Ads" : ""},</li>
           )}

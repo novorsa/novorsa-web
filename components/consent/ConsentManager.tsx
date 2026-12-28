@@ -13,6 +13,7 @@ import {
   writeConsent,
   type Consent,
 } from "@/lib/tracking";
+import { rememberSource } from "@/lib/visitSource";
 import type { Dict } from "@/content";
 
 /** Zmaže cookies daného nástroja na tejto doméne aj na nadradených doménach (napr. .novorsa.sk). */
@@ -40,6 +41,7 @@ export function ConsentManager({ t, cookiesHref }: { t: Dict["consent"]; cookies
     if (!hasTracking) return;
     const stored = readConsent();
     setConsent(stored);
+    rememberSource(Boolean(stored?.analytics));
     if (!stored) setOpen(true);
     const onOpen = () => {
       const c = readConsent();
@@ -57,6 +59,7 @@ export function ConsentManager({ t, cookiesHref }: { t: Dict["consent"]; cookies
     const prev = consent;
     const next: Consent = { v: 1, analytics: analytics && hasAnalytics, marketing: marketing && hasMarketing, date: new Date().toISOString() };
     writeConsent(next);
+    rememberSource(next.analytics);
     setConsent(next);
     setOpen(false);
     setDetails(false);
