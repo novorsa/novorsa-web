@@ -93,7 +93,7 @@ export function PrivacySk() {
         <ul>
           <li>Vercel Inc. (USA) – hosting webu, ochrana formulára pred robotmi a štatistiky bez cookies,</li>
           <li>Resend, Inc. (USA) – doručenie správy z formulára do našej e-mailovej schránky,</li>
-          <li>WebSupport s.r.o. (Slovensko) – e-mailová schránka a uchovanie komunikácie,</li>
+          <li>Microsoft Ireland Operations Limited (Írsko) – e-mailová schránka (Microsoft 365) a uchovanie komunikácie,</li>
           {(tracking.gaId || tracking.googleAdsId) && (
             <li>Google Ireland Limited (Írsko) – Google Analytics{tracking.googleAdsId ? " a Google Ads" : ""},</li>
           )}

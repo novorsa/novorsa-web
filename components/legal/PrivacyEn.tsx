@@ -97,7 +97,7 @@ export function PrivacyEn() {
         <ul>
           <li>Vercel Inc. (USA) – website hosting, bot protection for the form and cookieless statistics,</li>
           <li>Resend, Inc. (USA) – delivery of form messages to our mailbox,</li>
-          <li>WebSupport s.r.o. (Slovakia) – email mailbox and storage of communication,</li>
+          <li>Microsoft Ireland Operations Limited (Ireland) – email mailbox (Microsoft 365) and storage of communication,</li>
           {(tracking.gaId || tracking.googleAdsId) && (
             <li>Google Ireland Limited (Ireland) – Google Analytics{tracking.googleAdsId ? " and Google Ads" : ""},</li>
           )}
