@@ -776,6 +776,7 @@ export const en: Dict = {
       bot: { name: "Bot protection", purpose: "When the form is submitted, checks that it is not being sent by a bot. May store technical data in the browser.", duration: "session" },
       ga: { purpose: "Distinguishes visitors for traffic measurement.", duration: "2 years" },
       gaSession: { purpose: "Stores the state of the current visit.", duration: "2 years" },
+      source: { purpose: "Keeps the source of your visit (e.g. LinkedIn) so that we can see it with a submitted enquiry. Kept in browser storage, not as a cookie.", duration: "until the tab is closed" },
       gads: { purpose: "Measures conversions from Google Ads.", duration: "3 months" },
       meta: { purpose: "Measures and shows advertising on Facebook and Instagram.", duration: "3 months" },
       linkedin: { purpose: "Measures conversions and shows advertising on LinkedIn.", duration: "up to 1 year" },

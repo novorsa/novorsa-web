@@ -54,6 +54,7 @@ export default async function CookiesPage(props: LangParams) {
     ? [
         { name: "_ga", provider: "Google", ...r.ga },
         { name: "_ga_*", provider: "Google", ...r.gaSession },
+        { name: "novorsa_source", provider: "Novorsa", ...r.source },
       ]
     : [];
   const marketing: Row[] = [

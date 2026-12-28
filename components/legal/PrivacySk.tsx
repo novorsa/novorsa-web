@@ -22,7 +22,9 @@ export function PrivacySk() {
         <ul>
           <li>
             <strong>Kontaktný formulár:</strong> meno, priezvisko, spoločnosť, e-mail, oblasť a ak ich uvediete, aj IČO,
-            telefónne číslo a text správy. Účel: odpovedať na váš dopyt a pripraviť úvodnú konzultáciu.
+            telefónne číslo a text správy. Účel: odpovedať na váš dopyt a pripraviť úvodnú konzultáciu. K dopytu sa pripojí
+            aj zdroj návštevy (napríklad LinkedIn alebo Google), ak ho vieme zistiť, aby sme vedeli, odkiaľ k nám dopyty
+            prichádzajú.
           </li>
           <li>
             <strong>Ochrana formulára pred robotmi:</strong> pri odoslaní formulára sa overujú technické znaky prehliadača
@@ -55,6 +57,10 @@ export function PrivacySk() {
             Údaje z formulára: vybavenie vášho dopytu, teda opatrenia pred uzavretím zmluvy na vašu žiadosť (čl. 6 ods. 1
             písm. b) GDPR), a ak nás kontaktujete ako zástupca firmy, náš oprávnený záujem odpovedať na obchodný dopyt
             (čl. 6 ods. 1 písm. f) GDPR).
+          </li>
+          <li>
+            Zdroj návštevy pri dopyte: náš oprávnený záujem vedieť, čo nám prináša dopyty (čl. 6 ods. 1 písm. f) GDPR).
+            Medzi stránkami si ho web pamätá len s vaším súhlasom s analytickými cookies.
           </li>
           <li>
             Ochrana pred robotmi, štatistiky bez cookies a technické záznamy: náš oprávnený záujem na bezpečnosti a

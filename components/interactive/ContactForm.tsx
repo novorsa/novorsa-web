@@ -2,6 +2,7 @@
 
 import { useActionState, useEffect, useRef } from "react";
 import { trackLead } from "@/lib/tracking";
+import { visitSource } from "@/lib/visitSource";
 import { sendContact, type ContactState } from "@/app/actions";
 import type { Dict } from "@/content";
 import type { Lang } from "@/lib/i18n";
@@ -22,6 +23,7 @@ type FormProps = {
 export function ContactForm({ lang, t, areas, privacyHref, projectsHref, calculatorHref }: FormProps) {
   /** Ak server alebo firewall odpoveď odmietne (napr. limit 429), ukážeme zrozumiteľnú chybu namiesto pádu stránky. */
   const submit = async (prev: ContactState, formData: FormData): Promise<ContactState> => {
+    formData.set("source", visitSource());
     try {
       return await sendContact(prev, formData);
     } catch {

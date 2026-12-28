@@ -118,6 +118,9 @@ export async function sendContact(_prev: ContactState, formData: FormData): Prom
     };
   }
 
+  // Zdroj návštevy dopĺňa prehliadač. Je len informačný, preto pri chybnej hodnote dopyt neodmietame.
+  const source = get("source").replace(/[\u0000-\u001f\u007f]/g, " ").slice(0, LIMITS.source);
+
   const rows: [string, string][] = [
     ["Meno", `${values.firstName} ${values.lastName}`],
     ["Spoločnosť", values.company],
@@ -126,6 +129,7 @@ export async function sendContact(_prev: ContactState, formData: FormData): Prom
     ["Telefón", values.phone || "–"],
     ["Oblasť", values.area],
     ["Jazyk webu", lang.toUpperCase()],
+    ["Zdroj", source || "Nezistený"],
   ];
   const html = `<h2>Nový dopyt z webu Novorsa</h2><table cellpadding="6">${rows
     .map(([k, v]) => `<tr><td><strong>${k}</strong></td><td>${escape(v)}</td></tr>`)

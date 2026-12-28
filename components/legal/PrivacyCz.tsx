@@ -22,7 +22,9 @@ export function PrivacyCz() {
         <ul>
           <li>
             <strong>Kontaktní formulář:</strong> jméno, příjmení, společnost, e-mail, oblast a pokud je uvedete, také IČO,
-            telefonní číslo a text zprávy. Účel: odpovědět na váš dotaz a připravit úvodní konzultaci.
+            telefonní číslo a text zprávy. Účel: odpovědět na váš dotaz a připravit úvodní konzultaci. K dotazu se připojí
+            také zdroj návštěvy (například LinkedIn nebo Google), pokud ho dokážeme zjistit, abychom věděli, odkud k nám
+            dotazy přicházejí.
           </li>
           <li>
             <strong>Ochrana formuláře před roboty:</strong> při odeslání formuláře se ověřují technické znaky prohlížeče a
@@ -55,6 +57,10 @@ export function PrivacyCz() {
             Údaje z formuláře: vyřízení vašeho dotazu, tedy opatření před uzavřením smlouvy na vaši žádost (čl. 6 odst. 1
             písm. b) GDPR), a pokud nás kontaktujete jako zástupce firmy, náš oprávněný zájem odpovědět na obchodní dotaz
             (čl. 6 odst. 1 písm. f) GDPR).
+          </li>
+          <li>
+            Zdroj návštěvy u dotazu: náš oprávněný zájem vědět, co nám přináší dotazy (čl. 6 odst. 1 písm. f) GDPR).
+            Mezi stránkami si ho web pamatuje pouze s vaším souhlasem s analytickými cookies.
           </li>
           <li>
             Ochrana před roboty, statistiky bez cookies a technické záznamy: náš oprávněný zájem na bezpečnosti a

@@ -23,7 +23,8 @@ export function PrivacyEn() {
           <li>
             <strong>Contact form:</strong> first name, last name, company, email, area of interest and, if you provide
             them, company ID, phone number and message text. Purpose: to reply to your enquiry and prepare an initial
-            consultation.
+            consultation. The source of your visit (for example LinkedIn or Google) is attached to the enquiry if we can
+            determine it, so that we know where our enquiries come from.
           </li>
           <li>
             <strong>Protecting the form against bots:</strong> when the form is submitted, technical characteristics of
@@ -58,6 +59,10 @@ export function PrivacyEn() {
             Form data: handling your enquiry, i.e. steps taken at your request prior to entering into a contract (Art. 6(1)(b)
             GDPR) and, if you contact us on behalf of a company, our legitimate interest in replying to a business enquiry
             (Art. 6(1)(f) GDPR).
+          </li>
+          <li>
+            Source of the visit attached to an enquiry: our legitimate interest in knowing what brings us enquiries
+            (Art. 6(1)(f) GDPR). The website remembers it between pages only with your consent to analytics cookies.
           </li>
           <li>
             Bot protection, cookieless statistics and technical logs: our legitimate interest in the security and
